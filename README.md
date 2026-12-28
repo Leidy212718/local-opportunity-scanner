@@ -1,0 +1,74 @@
+# Local Opportunity Scanner
+
+A private research scanner. It finds **city × service** opportunities where people search, competition looks weak, jobs are worth money, and a real local business could pay. It labels each one **rent leads**, **sell leads**, **pitch iLocal SEO**, or **skip**.
+
+This is Phase 1: **research only.** No websites, domains, leads, outreach, sending, spending, or client contact.
+
+## Quick start
+
+Requires Python 3.10+ and nothing else.
+
+```bash
+python3 scanner.py "Ocala, FL" "well drilling"
+```
+
+That prints a Markdown report with every fact marked **measured**, **missing**, or **needs key** — never guessed. See [`sample-report.md`](sample-report.md) for a real output with no keys configured.
+
+## What it needs, and where it comes from
+
+| # | Data | Free source | Key needed? | Without a key |
+|---|---|---|---|---|
+| 1 | Monthly search volume | Google Ads Keyword Planner (manual export) or DataForSEO | Yes | **Missing** |
+| 2 | Who ranks on Google | Manual entry, or Treg free `treg.google.serp.organic:free` | Optional | **Missing** |
+| 3 | Competition strength | Public page analysis (HTTP fetch, no key) | No | Works |
+| 4 | Job value clues | Manual CSV entry from published prices | No | **Missing** |
+| 5 | Reachable local businesses | Manual entry or Treg free `treg.google.serp.local:free` | Optional | **Missing** |
+
+**Nothing is ever zero or guessed.** Missing stays missing.
+
+### Why some things need a key
+
+- **Search volume** is Google's private data. No free API gives it. Export it once from Keyword Planner, or connect a provider.
+- **Rankings and local businesses** can be checked by hand or through a free Treg key (10,000 calls/month advertised; 350/day, 50/hour; 30/day per endpoint).
+
+## Usage
+
+```bash
+# Scan one market (offline: only uses data you imported)
+python3 scanner.py "Ocala, FL" "well drilling"
+
+# Scan a batch from a CSV (city,service)
+python3 scanner.py --batch markets.csv --out reports/
+
+# Optional: make live calls to Treg's free endpoints
+export TREG_TOKEN="your-key"
+python3 scanner.py "Ocala, FL" "well drilling" --live
+```
+
+Run it on GitHub without a VPS: **Actions → "scan a market" → Run workflow**, enter a city and service, then download the `market-report` artifact. Add `TREG_TOKEN` as a repository secret to enable live calls.
+
+## Files
+
+| File | Purpose |
+|---|---|
+| `scanner.py` | CLI and report output |
+| `scanner_core.py` | Pure logic: facts, competition, decisions |
+| `test_scanner_core.py` | Unit tests (`python -m unittest discover -v`) |
+| `markets.csv` | Example batch list |
+| `data/volumes.csv` | Template for imported real search volume |
+| `data/businesses.csv` | Template for verified local operators |
+| `sample-report.md` | Example output |
+| `SCANNER-BRIEF.md` | The original Phase 1 brief |
+
+## Decisions
+
+Each market gets a label and a confidence based on **evidence present**:
+
+- **rent leads** — recurring demand, plausible ranking opportunity, economic signal, and one credible operator.
+- **sell leads** — same, with multiple independent operators overlapping the area.
+- **pitch iLocal SEO** — a verified operator exists but has a documented visibility gap.
+- **skip** — poor fit, or not enough evidence. A missing-data market is never promoted.
+
+## License
+
+MIT. Use it privately or commercially.
