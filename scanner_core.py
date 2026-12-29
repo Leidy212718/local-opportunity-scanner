@@ -41,6 +41,7 @@ class Market:
     job_value: Fact = field(default_factory=Fact)
     businesses: list = field(default_factory=list)    # list[dict]
     businesses_source: Fact = field(default_factory=Fact)
+    public_sources: list = field(default_factory=list)
 
     def __post_init__(self):
         if not self.phrase:

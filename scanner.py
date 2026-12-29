@@ -1,7 +1,7 @@
 """Command-line entry point for the Local Opportunity Scanner.
 
 Phase 1: research only. No outreach, no spending, no contact.
-Only performs network requests when a Treg key is provided AND --live is passed.
+Use --collect for public sources or --live for optional Treg access.
 """
 from __future__ import annotations
 
@@ -178,14 +178,30 @@ def render(m: Market) -> str:
         for b in m.businesses:
             lines.append(f"| {b.get('name', '')} | {b.get('website', '')} | {bool(b.get('verified'))} |")
         lines.append("")
+    if m.public_sources:
+        lines += ['## Public business signals (unverified)', '',
+                  'Listings are not proof of service coverage or customer intake. Names may overlap across sources.', '']
+        for source in m.public_sources:
+            lines += [source.get('source', ''), '',
+                      f"{source.get('observed_at', '')} — {source['status']}", '']
+            if source['records']:
+                lines += ['| Business | Listings | Contact signal | Source |', '|---|---:|---|---|']
+                for row in source['records']:
+                    name = row['name'].replace('|', '\\|').replace('\n', ' ')
+                    signal = 'listed' if row['contact_listed'] else 'unknown'
+                    lines.append(f"| {name} | {row['listings']} | {signal} | {row['profile']} |")
+                lines.append('')
     return "\n".join(lines)
 
 
 # ---------------------------------------------------------------- main
 
 def build_market(city: str, service: str, volumes: dict, businesses: dict,
-                 live: bool, token: str) -> Market:
+                 live: bool, token: str, collect_public: bool = False) -> Market:
     m = Market(city=city.strip(), service=service.strip())
+    if collect_public:
+        from public_sources import collect
+        m.public_sources = collect(m.city, m.service)
     enrich_market(m, volumes, businesses, live, token)
     return m
 
@@ -200,6 +216,7 @@ def main(argv=None) -> int:
     ap.add_argument("--businesses", default="data/businesses.csv")
     ap.add_argument("--live", action="store_true", help="make live Treg calls (needs TREG_TOKEN)")
     ap.add_argument("--json", action="store_true", help="also print JSON")
+    ap.add_argument('--collect', action='store_true', help='collect keyless public business signals')
     args = ap.parse_args(argv)
 
     token = os.environ.get("TREG_TOKEN", "")
@@ -212,7 +229,7 @@ def main(argv=None) -> int:
         with open(args.batch, newline="", encoding="utf-8") as fh:
             for row in csv.DictReader(fh):
                 m = build_market(row["city"], row["service"], volumes, businesses,
-                                 args.live, token)
+                                 args.live, token, args.collect)
                 slug = f"{row['city']}-{row['service']}".lower().replace(" ", "-").replace(",", "")
                 (outdir / f"{slug}.md").write_text(render(m), encoding="utf-8")
                 print(f"wrote {outdir / (slug + '.md')}")
@@ -221,13 +238,13 @@ def main(argv=None) -> int:
     if not args.city or not args.service:
         ap.error("provide city and service, or --batch markets.csv")
 
-    m = build_market(args.city, args.service, volumes, businesses, args.live, token)
+    m = build_market(args.city, args.service, volumes, businesses, args.live, token, args.collect)
     print(render(m))
     if args.json:
         print(json.dumps({
             "city": m.city, "service": m.service, "phrase": m.phrase,
             "decision": decide(m)[0], "reason": decide(m)[1],
-            "evidence": evidence_score(m),
+            "evidence": evidence_score(m), "public_sources": m.public_sources,
         }, indent=2))
     return 0
 

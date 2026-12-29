@@ -9,10 +9,12 @@ This is Phase 1: **research only.** No websites, domains, leads, outreach, sendi
 Requires Python 3.10+ and nothing else.
 
 ```bash
-python3 scanner.py "Ocala, FL" "well drilling"
+python3 scanner.py "Ocala, FL" "well drilling" --collect
 ```
 
-That prints a Markdown report with every fact marked **measured**, **missing**, or **needs key** — never guessed. See [`sample-report.md`](sample-report.md) for a real output with no keys configured.
+`--collect` queries public data without keys, also in small `--batch` runs. Use exact US city capitalization and two-letter state. Florida well drilling checks the [Southwest Florida district registry](https://www.swfwmd.state.fl.us/epermitting/well-contractors) for matching business addresses, not statewide coverage. All markets query [OpenStreetMap](https://www.openstreetmap.org/copyright) via Overpass (up to 50 named features within a unique level-8 city boundary). Common trades use category tags; other services use a business-name match. Coverage is incomplete. Respect public service limits; avoid bulk scans.
+
+Reports include dates, business names grouped within source, listing counts, links and contact presence, not phone numbers. Results are unverified, excluded from scoring, and do not establish demand. Source failures are distinct from empty results. No flag means offline; see [`sample-report.md`](sample-report.md).
 
 ## What it needs, and where it comes from
 
@@ -20,9 +22,9 @@ That prints a Markdown report with every fact marked **measured**, **missing**, 
 |---|---|---|---|---|
 | 1 | Monthly search volume | Google Ads Keyword Planner (manual export) or DataForSEO | Yes | **Missing** |
 | 2 | Who ranks on Google | Manual entry, or Treg free `treg.google.serp.organic:free` | Optional | **Missing** |
-| 3 | Competition strength | Public page analysis (HTTP fetch, no key) | No | Works |
-| 4 | Job value clues | Manual CSV entry from published prices | No | **Missing** |
-| 5 | Reachable local businesses | Manual entry or Treg free `treg.google.serp.local:free` | Optional | **Missing** |
+| 3 | Competition | Basic domain classification of Treg rankings only | Yes | Missing |
+| 4 | Job value clues | CPC import; job ticket not implemented so decisions stay on hold (skip) | No | Import only |
+| 5 | Business evidence | Public sources with `--collect`, verified CSV or optional Treg | No | Public signals |
 
 **Nothing is ever zero or guessed.** Missing stays missing.
 
@@ -45,7 +47,7 @@ export TREG_TOKEN="your-key"
 python3 scanner.py "Ocala, FL" "well drilling" --live
 ```
 
-Run it on GitHub without a VPS: **Actions → "scan a market" → Run workflow**, enter a city and service, then download the `market-report` artifact. Add `TREG_TOKEN` as a repository secret to enable live calls.
+Run it on GitHub without a VPS: **Actions → "scan a market" → Run workflow**, enter a city and service, then download the `market-report` artifact. The workflow uses `--collect` only. Treg remains optional via CLI.
 
 ## Files
 
