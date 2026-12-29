@@ -1,0 +1,60 @@
+{
+  "provider": "searxng",
+  "instance": "https://searxng.world",
+  "observed_date": "2026-12-29",
+  "observed_note": "UTC date; exact request timestamps were not captured by the browser fetch.",
+  "raw_fields_returned": ["query", "number_of_results", "results[].url", "results[].title", "results[].content", "results[].engine", "results[].engines", "results[].positions", "results[].score", "results[].category", "results[].parsed_url", "results[].template", "unresponsive_engines"],
+  "warning": "SearXNG is a metasearch engine. These are mixed-engine results, not Google rankings. Public-instance availability and terms can change.",
+  "phrases": [
+    {
+      "query": "well drilling Ocala FL",
+      "number_of_results": 20,
+      "unresponsive_engines": [["yahoo japan", "too many requests"], ["seznam", "too many requests"], ["right dao", "too many requests"]],
+      "top_results": [
+        {"url": "https://ocalawelldrilling.com/", "title": "Well Drilling in Ocala, FL | Call Now (352) 386-5984", "content": "Well Drilling in Ocala, Florida. Water well drilling, pump work, and well service for Marion County. Tell us about your property and we'll connect you with a local contractor.", "engine": "yandex", "engines": ["yandex"], "positions": [1], "score": 1.0, "category": "general"},
+        {"url": "https://en.wikipedia.org/wiki/University_of_Florida_Health", "title": "University of Florida Health", "content": "acquisition in September 2023. Plans have been announced to open new hospitals in Ocala, and Palm Beach Gardens. Scripps Research's Florida branch is now a part", "engine": "wikipedia", "engines": ["wikipedia"], "positions": [1], "score": 1.0, "category": "general"},
+        {"url": "https://www.gktoday.in/well-drilling/", "title": "Well Drilling – GKToday", "content": "Well Drilling is the engineered process of creating narrow, deep holes in the ground to access subsurface resources or to inject fluids into geological fo…", "engine": "mwmbl", "engines": ["mwmbl"], "positions": [1], "score": 1.0, "category": "general"}
+      ]
+    },
+    {
+      "query": "water well drilling Gainesville FL",
+      "number_of_results": 5,
+      "unresponsive_engines": [["yahoo japan", "too many requests"], ["seznam", "too many requests"], ["right dao", "too many requests"]],
+      "top_results": [
+        {"url": "https://welldrillingcosts.com/cities/gainesville-fl/", "title": "Well Drilling Cost in Gainesville, FL (2026)", "content": "Water well drilling in Gainesville, FL costs $22–$52 per foot, averaging $3,500 total. Get free quotes from local well drillers.Well Drillers in Gainesville, FL. Top-rated well drilling contractors serving Gainesville, sorted by customer ratings and verified credentials.", "engine": "yandex", "engines": ["yandex"], "positions": [1], "score": 1.0, "category": "general"},
+        {"url": "https://en.wikipedia.org/wiki/History_of_Gainesville,_Florida", "title": "History of Gainesville, Florida", "content": "The city of Gainesville, Florida, USA, was incorporated in 1869. About 12,000 years ago Paleo-Indians lived in Florida, but fewer than 100 sites have", "engine": "wikipedia", "engines": ["wikipedia"], "positions": [1], "score": 1.0, "category": "general"},
+        {"url": "https://www.gktoday.in/well-drilling/", "title": "Well Drilling – GKToday", "content": "Well Drilling is the engineered process of creating narrow, deep holes in the ground to access subsurface resources or to inject fluids into geological fo…", "engine": "mwmbl", "engines": ["mwmbl"], "positions": [1], "score": 1.0, "category": "general"}
+      ]
+    },
+    {
+      "query": "emergency plumber Tampa FL",
+      "number_of_results": 5,
+      "unresponsive_engines": [["yahoo japan", "too many requests"], ["seznam", "too many requests"], ["right dao", "too many requests"]],
+      "top_results": [
+        {"url": "https://plumbingcompanies.online/plumbing/florida/tampa/emergency-plumber/", "title": "Best Emergency Plumbers in Tampa, FL (2026) — 24/7 Emergency...", "content": "How are local emergency plumbers ranked on this Tampa, FL page? Every company listed above has a verified physical address inside Tampa, FL (drawn from our 158-company Tampa database, spanning key ZIP codes like 33619, 33609, and 33605).", "engine": "yandex", "engines": ["yandex"], "positions": [1], "score": 1.0, "category": "general"},
+        {"url": "https://en.wikipedia.org/wiki/2022_United_States_House_of_Representatives_elections_in_Florida", "title": "2022 United States House of Representatives elections in Florida", "content": "Florida Division of Emergency Management, and former state representative Allen Ellison, political consultant and nominee for FL-17 in 2018 and 2020 Michaelangelo", "engine": "wikipedia", "engines": ["wikipedia"], "positions": [1], "score": 1.0, "category": "general"},
+        {"url": "https://draindocplumbing.nyc/", "title": "24/7 Emergency Plumber NYC | Drain Doc Plumbing", "content": "24/7 emergency plumber in NYC for burst pipes, sewer backups, clogged drains, water heaters and flooded basements. All 5 boroughs. Call (718) 912-8816.", "engine": "mwmbl", "engines": ["mwmbl"], "positions": [1], "score": 1.0, "category": "general"}
+      ]
+    },
+    {
+      "query": "roof replacement Austin TX",
+      "number_of_results": 5,
+      "unresponsive_engines": [["yahoo japan", "too many requests"], ["seznam", "too many requests"], ["right dao", "too many requests"]],
+      "top_results": [
+        {"url": "https://austinroofingcompany.com/services/roof-replacement-austin-tx", "title": "Roof Replacement Austin, TX | 1-2 Day Tear-Off & New Roofs", "content": "Roof Replacement and Re-Roofing in Austin, TX.Roofer inspecting and marking an aging shingle roof before tear-off begins during a roof replacement in Austin, TX.", "engine": "yandex", "engines": ["yandex"], "positions": [1], "score": 1.0, "category": "general"},
+        {"url": "https://en.wikipedia.org/wiki/Austin_FX4", "title": "Austin FX4", "content": "TX-series and the current LEVC TX - continue the FX4's basic styling cues and overall aesthetic. The FX4 London taxi was the successor to the Austin FX3", "engine": "wikipedia", "engines": ["wikipedia"], "positions": [1], "score": 1.0, "category": "general"},
+        {"url": "https://accurateroofingaustin.com/roof-replacement-austin-tx/", "title": "Roof Replacement Austin Tx | Since 2004 | A+ Rated w/BBB", "content": "When it comes to roof replacement in Austin, TX, you need a local roofing contractor you can trust—one with a proven track record of quality, integrity, and exceptional customer service.", "engine": "yandex", "engines": ["yandex"], "positions": [2], "score": 0.5, "category": "general"}
+      ]
+    },
+    {
+      "query": "teeth whitening Denver CO",
+      "number_of_results": 5,
+      "unresponsive_engines": [["yahoo japan", "too many requests"], ["seznam", "too many requests"], ["right dao", "too many requests"]],
+      "top_results": [
+        {"url": "https://www.5280teethwhitening.com/", "title": "Teeth Whitening Service in Denver, Colorado | 5280 Teeth Whitening", "content": "Enjoy whiter teeth in just one visit! 5280 Teeth Whitening is proud to be Denver's #1 choice for Cosmetic Teeth Whitening. Named \"Best of Denver\" 2012-2019 and rated 5 stars with 850+ reviews! We specialize in sensitive teeth.", "engine": "yandex", "engines": ["yandex"], "positions": [1], "score": 1.0, "category": "general"},
+        {"url": "https://en.wikipedia.org/wiki/Hydrogen_peroxide", "title": "Hydrogen peroxide", "content": "used for tooth whitening. It may be found in most whitening toothpastes. Hydrogen peroxide has shown positive results involving teeth lightness and chroma", "engine": "wikipedia", "engines": ["wikipedia"], "positions": [1], "score": 1.0, "category": "general"},
+        {"url": "https://www.nhs.uk/conditions/teeth-whitening/", "title": "Teeth whitening - NHS", "content": "Teeth whitening Lacheev / Thinkstock https://www.istockphoto.com/gb/photo/teeth-whitening-lamp-ultravioleta-the-girl-on-reception-at-gm590064358-10139410…", "engine": "mwmbl", "engines": ["mwmbl"], "positions": [1], "score": 1.0, "category": "general"}
+      ]
+    }
+  ]
+}

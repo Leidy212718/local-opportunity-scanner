@@ -42,9 +42,15 @@ python3 scanner.py "Ocala, FL" "well drilling"
 # Scan a batch from a CSV (city,service)
 python3 scanner.py --batch markets.csv --out reports/
 
-# Optional: make live calls to Treg's free endpoints
+# Optional: keyless SearXNG fallback (mixed engines; not Google-only)
+python3 scanner.py "Ocala, FL" "well drilling" --serp-provider searxng --searx-url https://searxng.world
+
+# Optional: self-hosted OpenSERP (Google/Bing/etc; no API key)
+python3 scanner.py "Ocala, FL" "well drilling" --serp-provider openserp --openserp-url http://127.0.0.1:7000
+
+# Optional: Treg free endpoints
 export TREG_TOKEN="your-key"
-python3 scanner.py "Ocala, FL" "well drilling" --live
+python3 scanner.py "Ocala, FL" "well drilling" --serp-provider treg
 ```
 
 Run it on GitHub without a VPS: **Actions → "scan a market" → Run workflow**, enter a city and service, then download the `market-report` artifact. The workflow uses `--collect` only. Treg remains optional via CLI.
@@ -59,6 +65,10 @@ Run it on GitHub without a VPS: **Actions → "scan a market" → Run workflow**
 | `markets.csv` | Example batch list |
 | `data/volumes.csv` | Template for imported real search volume |
 | `data/businesses.csv` | Template for verified local operators |
+| `serp_providers.py` | Keyless SearXNG and self-hosted OpenSERP adapters |
+| `docs/DATA_ROUTES.md` | Treg/DataForSEO/open-source audit, limits, proof, import rules |
+| `proof/searxng-5-phrases.json` | Live five-phrase SearXNG proof (mixed engines, not Google) |
+| `proof/treg-unauth.txt` | Treg token-gate probe |
 | `sample-report.md` | Example output |
 | `SCANNER-BRIEF.md` | The original Phase 1 brief |
 

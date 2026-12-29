@@ -47,8 +47,12 @@ def treg_call(endpoint: str, payload: dict, token: str) -> dict:
 # ---------------------------------------------------------------- enrich
 
 def enrich_market(m: Market, volumes: dict, businesses: dict,
-                  live: bool, token: str, limit: int = 2) -> None:
-    """Fill facts from local files first, then (optionally) live Treg calls."""
+                  live: bool, token: str, limit: int = 2,
+                  serp_provider: str = "none", searx_url: str = "",
+                  openserp_url: str = "", serp_engine: str = "google",
+                  serp_count: int = 10) -> None:
+    """Fill facts from local files first, then optional SERP providers."""
+    serp_provider = (serp_provider or "none").lower()
     city_key = m.city.strip().lower()
     service_key = m.service.strip().lower()
 
@@ -70,8 +74,9 @@ def enrich_market(m: Market, volumes: dict, businesses: dict,
     if m.businesses:
         m.businesses_source = Fact(len(m.businesses), MEASURED, "import", "")
 
-    # 3. Live Treg (only when explicitly asked)
-    if live and token and limit > 0:
+    # 3. Live Treg (only when explicitly asked, or provider=treg)
+    use_treg = (live or serp_provider == "treg") and bool(token) and serp_provider in ("none", "treg")
+    if use_treg and limit > 0:
         try:
             res = treg_call(SERP_ENDPOINT, {"q": m.phrase}, token)
             limit -= 1
@@ -107,6 +112,24 @@ def enrich_market(m: Market, volumes: dict, businesses: dict,
                     m.businesses_source = Fact(len(places), MEASURED, LOCAL_ENDPOINT, now_utc())
             except Exception as exc:
                 m.businesses_source = Fact(None, MISSING, LOCAL_ENDPOINT, "", f"call failed: {exc}")
+
+    # 3b. Keyless/open-source SERP providers (one call per market)
+    if serp_provider in ("searxng", "openserp"):
+        from serp_providers import fetch_searxng, fetch_openserp
+        if serp_provider == "searxng":
+            resp = fetch_searxng(searx_url, m.phrase, serp_count)
+        else:
+            resp = fetch_openserp(openserp_url, m.phrase, serp_engine, serp_count)
+        if resp.results:
+            m.rankings = resp.results
+            m.rankings_source = Fact(len(resp.results), MEASURED, resp.source, resp.observed_at)
+            m.competition = Fact(summarize_competition(resp.results), MEASURED,
+                                 resp.source, resp.observed_at)
+        else:
+            m.rankings_source = Fact(None, MISSING, resp.source, resp.observed_at,
+                                     resp.error or "no results returned")
+    elif serp_provider == "treg" and not token:
+        m.rankings_source = Fact(None, NEEDS_KEY, SERP_ENDPOINT, "", "TREG_TOKEN not set")
 
     # 4. Derive competition from manually supplied rankings if present
     if not m.competition.known and m.rankings:
@@ -169,9 +192,9 @@ def render(m: Market) -> str:
         "",
     ]
     if m.rankings:
-        lines += ["## Ranking sites", "", "| # | Domain | Kind |", "|---:|---|---|"]
+        lines += ["## Ranking sites", "", "| # | Domain | Kind | Engine |", "|---:|---|---|---|"]
         for r in m.rankings:
-            lines.append(f"| {r.get('position', '')} | {r.get('domain', '')} | {r.get('kind', 'unknown')} |")
+            lines.append(f"| {r.get('position', '')} | {r.get('domain', '')} | {r.get('kind', 'unknown')} | {r.get('engine', 'unknown')} |")
         lines.append("")
     if m.businesses:
         lines += ["## Local businesses", "", "| Name | Website | Verified |", "|---|---|---|"]
@@ -197,12 +220,18 @@ def render(m: Market) -> str:
 # ---------------------------------------------------------------- main
 
 def build_market(city: str, service: str, volumes: dict, businesses: dict,
-                 live: bool, token: str, collect_public: bool = False) -> Market:
+                 live: bool, token: str, collect_public: bool = False,
+                 serp_provider: str = "none", searx_url: str = "",
+                 openserp_url: str = "", serp_engine: str = "google",
+                 serp_count: int = 10) -> Market:
     m = Market(city=city.strip(), service=service.strip())
     if collect_public:
         from public_sources import collect
         m.public_sources = collect(m.city, m.service)
-    enrich_market(m, volumes, businesses, live, token)
+    enrich_market(m, volumes, businesses, live, token,
+                  serp_provider=serp_provider, searx_url=searx_url,
+                  openserp_url=openserp_url, serp_engine=serp_engine,
+                  serp_count=serp_count)
     return m
 
 
@@ -217,6 +246,12 @@ def main(argv=None) -> int:
     ap.add_argument("--live", action="store_true", help="make live Treg calls (needs TREG_TOKEN)")
     ap.add_argument("--json", action="store_true", help="also print JSON")
     ap.add_argument('--collect', action='store_true', help='collect keyless public business signals')
+    ap.add_argument("--serp-provider", choices=["none", "searxng", "openserp", "treg"], default="none",
+                    help="SERP source: searxng/openserp need no key; treg needs TREG_TOKEN")
+    ap.add_argument("--searx-url", default="https://searxng.world", help="SearXNG base URL")
+    ap.add_argument("--openserp-url", default="http://127.0.0.1:7000", help="self-hosted OpenSERP base URL")
+    ap.add_argument("--serp-engine", default="google", help="OpenSERP engine (google, bing, duckduckgo...)")
+    ap.add_argument("--serp-count", type=int, default=10, help="max results (capped at 20)")
     args = ap.parse_args(argv)
 
     token = os.environ.get("TREG_TOKEN", "")
@@ -229,7 +264,9 @@ def main(argv=None) -> int:
         with open(args.batch, newline="", encoding="utf-8") as fh:
             for row in csv.DictReader(fh):
                 m = build_market(row["city"], row["service"], volumes, businesses,
-                                 args.live, token, args.collect)
+                                 args.live, token, args.collect,
+                                 args.serp_provider, args.searx_url, args.openserp_url,
+                                 args.serp_engine, args.serp_count)
                 slug = f"{row['city']}-{row['service']}".lower().replace(" ", "-").replace(",", "")
                 (outdir / f"{slug}.md").write_text(render(m), encoding="utf-8")
                 print(f"wrote {outdir / (slug + '.md')}")
@@ -238,13 +275,20 @@ def main(argv=None) -> int:
     if not args.city or not args.service:
         ap.error("provide city and service, or --batch markets.csv")
 
-    m = build_market(args.city, args.service, volumes, businesses, args.live, token, args.collect)
+    m = build_market(args.city, args.service, volumes, businesses, args.live, token, args.collect,
+                     args.serp_provider, args.searx_url, args.openserp_url,
+                     args.serp_engine, args.serp_count)
     print(render(m))
     if args.json:
         print(json.dumps({
             "city": m.city, "service": m.service, "phrase": m.phrase,
             "decision": decide(m)[0], "reason": decide(m)[1],
             "evidence": evidence_score(m), "public_sources": m.public_sources,
+            "rankings": m.rankings,
+            "rankings_source": {"status": m.rankings_source.status,
+                                "source": m.rankings_source.source,
+                                "observed_at": m.rankings_source.observed_at,
+                                "note": m.rankings_source.note},
         }, indent=2))
     return 0
 

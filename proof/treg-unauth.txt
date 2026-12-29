@@ -1,0 +1,15 @@
+Treg unauthenticated probe — 2026-12-29
+
+Request:
+POST https://treg.to/call/treg.google.serp.organic:free
+Content-Type: application/json
+Body: {"q":"well drilling Ocala FL"}
+No X-Treg-Token header.
+
+Response:
+HTTP 401
+{"detail":"not authenticated","hint":"Sign in with `treg login`, or use a current key from https://treg.to."}
+
+Result: Treg free endpoints are token-gated. A disposable account/key was not
+available in this environment, so no live Treg field payload was collected.
+No paid call, signup, card, or private data was used.
