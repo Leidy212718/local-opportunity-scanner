@@ -26,8 +26,8 @@ class SerpResponse:
     observed_at: str
     results: list = field(default_factory=list)
     meta: dict = field(default_factory=dict)
-    raw: dict = field(default_factory=dict)
     error: str = ""
+    raw: dict = field(default_factory=dict)
 
 
 def _now() -> str:
