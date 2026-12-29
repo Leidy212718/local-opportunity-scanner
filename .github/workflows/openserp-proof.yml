@@ -1,0 +1,45 @@
+name: openserp proof
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "proof_opensersp.py"
+      - "proof/phrases.csv"
+      - ".github/workflows/openserp-proof.yml"
+
+jobs:
+  google-proof:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Start self-hosted OpenSERP
+        run: |
+          docker run -d --name openserp --init -p 127.0.0.1:7000:7000 \
+            karust/openserp serve -a 0.0.0.0 -p 7000
+          for i in $(seq 1 45); do
+            if curl -fsS http://127.0.0.1:7000/ready >/dev/null 2>&1; then
+              echo "OpenSERP ready"
+              break
+            fi
+            if curl -fsS http://127.0.0.1:7000/health >/dev/null 2>&1; then
+              echo "OpenSERP healthy"
+              break
+            fi
+            sleep 2
+          done
+          curl -fsS http://127.0.0.1:7000/ready || curl -fsS http://127.0.0.1:7000/health
+      - name: Run five Google phrases and validate every row
+        run: python proof_opensersp.py --base-url http://127.0.0.1:7000 --engine google
+      - name: Upload raw proof
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: openserp-google-proof
+          path: proof/openserp-5-phrases.json
+      - name: Stop OpenSERP
+        if: always()
+        run: docker stop openserp || true

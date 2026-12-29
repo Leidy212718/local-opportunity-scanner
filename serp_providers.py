@@ -26,6 +26,7 @@ class SerpResponse:
     observed_at: str
     results: list = field(default_factory=list)
     meta: dict = field(default_factory=dict)
+    raw: dict = field(default_factory=dict)
     error: str = ""
 
 
@@ -100,6 +101,7 @@ def fetch_searxng(base_url: str, query: str, count: int = 10) -> SerpResponse:
         "answers": data.get("answers") or [],
         "suggestions": data.get("suggestions") or [],
     }
+    out.raw = data
     return out
 
 
@@ -139,4 +141,5 @@ def fetch_openserp(base_url: str, query: str, engine: str = "google", limit: int
             {"type": item.get("type", "organic"), "position_absolute": pos},
         ))
     out.meta = {"query": data.get("query"), "meta": data.get("meta")}
+    out.raw = data
     return out
