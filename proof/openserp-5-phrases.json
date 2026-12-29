@@ -1,0 +1,1667 @@
+{
+  "provider": "openserp",
+  "engine_requested": "google",
+  "base_url": "http://127.0.0.1:7000",
+  "phrase_count": 5,
+  "validation_errors": [],
+  "phrases": [
+    {
+      "city": "Ocala FL",
+      "service": "well drilling",
+      "phrase": "well drilling Ocala FL",
+      "source": "openserp:http://127.0.0.1:7000/google",
+      "observed_at": "2026-12-29T01:29:00Z",
+      "error": "",
+      "meta": {
+        "query": {
+          "text": "well drilling Ocala FL",
+          "engines_requested": [
+            "google"
+          ]
+        },
+        "meta": {
+          "request_id": "01a2bf6a-3d71-77b1-8034-a1c66ec1c5f9",
+          "requested_at": "2026-12-29T01:29:00Z",
+          "took_ms": 3652,
+          "engines_failed": [],
+          "version": "2.1"
+        }
+      },
+      "results": [
+        {
+          "position": 1,
+          "domain": "facebook.com",
+          "url": "https://www.facebook.com/100089974276383/?locale=en_GB",
+          "title": "Sweetwater Well Drilling & Pump Services | Ocala FL",
+          "snippet": "Sweetwater Well Drilling & Pump Services \u2026 82 Locust Dr, Ocala, FL, United States, 34472 (352) 402-9355 info@sweetwaterwell.org",
+          "engine": "google",
+          "kind": "directory",
+          "type": "organic",
+          "position_absolute": 1
+        },
+        {
+          "position": 2,
+          "domain": "google.com",
+          "url": "https://www.google.com/goto?url=CAESgAEBxCJF1-OdEWoS4fCo5iQ3ueEW7VuIus3vVfiWzkJmE83XKv8t5JYKA9kRlvu8xNEVfw6AaRcnrV3rJ0ISs8fAM1jVNmtV68Q2DseOUOveXSYp2l2kP633-rRgiKWSfvHW52pz9E-ARehPzVo7SRsHrc3rDtQcGwoHyOx_o1mQBg",
+          "title": "Water Well Service Contractors Near Ocala, FL",
+          "snippet": "Find qualified well drilling and water well service companies near Ocala, FL (229) 938-3754 (912) 772-5395 (478) 984-4470 (478) 275-0013 (912) 857-3542",
+          "engine": "google",
+          "kind": "unknown",
+          "type": "organic",
+          "position_absolute": 2
+        },
+        {
+          "position": 3,
+          "domain": "google.com",
+          "url": "https://www.google.com/goto?url=CAEShAEBxCJF16xssWAltwJrPTTTi9CmYkEzQ7-J_szoqo26bw8KozQEVbKtQAGPWFRYb5DJuaOTsJsNFy9BDZb_9g96DW_w86DcVnJ_mpvXqPVaoav6JBhyrpHdj8MNHHPbmswXFAQVWvfqlR3NPWtauwHuxVz2w3nJBt7Szy4Uy6l2zMdOsLg",
+          "title": "What are good 24-hour well services near Ocala?",
+          "snippet": "Hey everyone. Need asap recommendation for 24 hr well service \u2026help!!!!!",
+          "engine": "google",
+          "kind": "unknown",
+          "type": "organic",
+          "position_absolute": 3
+        },
+        {
+          "position": 4,
+          "domain": "google.com",
+          "url": "https://www.google.com/goto?url=CAESjQEBxCJF1ys90shyETD1jbgDV1_nztD62VwAHtTYp3fJcgpmGai6Vj-NOEjdno-z-KdAvusV9tMIS_MMjxmYDXFeFDJJw3mGVlgEaWuw3bwXp4Dv1hsrHvmrHwVIHDXh-KaTmx2rYQKkFnos6rJ8869FSaFhZhHMl9iBAY45XCWLQ9zhsVgAKZ9wwMK6cjs",
+          "title": "Sweetwater Well Drilling & Pump Service Inc. - Ocala, FL",
+          "snippet": "Provides residential and commercial well drilling, pump service,&nbsp;... Reasonable prices. Very knowledgeable. Compassionate too.",
+          "engine": "google",
+          "kind": "unknown",
+          "type": "organic",
+          "position_absolute": 4
+        },
+        {
+          "position": 5,
+          "domain": "google.com",
+          "url": "https://www.google.com/goto?url=CAESjgEBxCJF108suImbkX2AuM_Vg0Yy46rqp35tCB-tnYbnODHpmvfiulJU0E6XTHWnBYz82LnkK7ns_HiL3D4DKTDVup2SIYUUQS2NaNgt1eChZVFq3MaZQJ_8JasMCXITR_hcsfK4yZU1h-TQCXfvQMRASmrmcwFbV5RG9hO1TzFRK0OWGm7wca8KKwU2Ydz1",
+          "title": "Godwin's Well Drilling & Pump Service - Florida",
+          "snippet": "Godwin's Well Drilling & Pump Service 2131 N Magnolia Ave Ste 103, Ocala, FL, 34475-9267",
+          "engine": "google",
+          "kind": "unknown",
+          "type": "organic",
+          "position_absolute": 5
+        },
+        {
+          "position": 6,
+          "domain": "google.com",
+          "url": "https://www.google.com/goto?url=CAEShQEBxCJF18G-NrfLDptDup5Zj7HHiLt8HX2hKoCP25VO_fOcrwF_4TtIimElacMq4xbE_aI669ze_57uljIbe36Av1egZT37Mm1rlfmvro2TLTcM1gZcGnRe6erdd_YzJNYl2o3wiPcd3YZ_TeurM7vrJoH5ZzfVTlX0qyYf-gNBj8dYCQy7",
+          "title": "Well Drilling & Pump Service - The Ocala List",
+          "snippet": "Browse well drilling &amp; pump service in Ocala (352) 758-7581 \u2026 3657 NW Gainesville Rd, Phone (352) 758-7581 Email merrell@theocalalist.\u00a0...",
+          "engine": "google",
+          "kind": "unknown",
+          "type": "organic",
+          "position_absolute": 6
+        },
+        {
+          "position": 7,
+          "domain": "google.com",
+          "url": "https://www.google.com/goto?url=CAESrgEBxCJF1z8RDTnzu6IZjX8r-RQTm3LAMrUYt3rPZ8OfGiLOegSKkZxjQ_InltYJ6IzxLm-pZ73vh9eW2qnFHwaqD8PwMARyCGS_bVrIL5YjMfldvU3xvLcHOiYq_dVf0mpZ25HISel8EwURG3vITCrIYQ-ybEsoI2Hp4WDfeD0zdiMIfyPVMwSKrjOZz8bSD2PzmEL69OQywL4GSh555pkHxmxQanKV28YprrS3ktw",
+          "title": "TOP 10 BEST Well Drilling near Horizons West / ... - Yelp",
+          "snippet": "(407) 408-0013 Service (689) 331-8083 estimates \u2026 82 Locust Dr, Ocala, FL 34472 (352) 484-4552 hour! offers pump sales, service & installation",
+          "engine": "google",
+          "kind": "unknown",
+          "type": "organic",
+          "position_absolute": 7
+        },
+        {
+          "position": 8,
+          "domain": "google.com",
+          "url": "https://www.google.com/goto?url=CAES3AEBxCJF12Mmk5fbCMLONsd6RMevuWFs66rz37TwVisrkR_DicWfA7niVNmbW0HRXODkr1vlHRWUMhbS8L95EOnQFfTIUcDqFArfyfOgsIhP44_Rge2u-9mdSwPBQ3PhB-uGMCLOPHKUsGrKBVuQWAcKboHeyol1Ox1QAhU1MBJb7EIww0LWc9KW8sxliMkzQWfovjEKOdJjYexBl5A1Hy8BFH1moJeQCPpci3Npfj0jrfXbe1rh6RNj5wVflBZsjYEItMB_rpw2CWIkbLTBUOUkNrRNXVvsfpMDRyeT",
+          "title": "Challenger well pressure tank installation in Ocala FL",
+          "snippet": "Well Drilling and Pump Service 352-629-1098 New Well Construction for Residential, Irrigation, and Equestrian Arena. Licensed and Insured, us\u00a0...",
+          "engine": "google",
+          "kind": "unknown",
+          "type": "organic",
+          "position_absolute": 8
+        }
+      ],
+      "raw": {
+        "query": {
+          "text": "well drilling Ocala FL",
+          "engines_requested": [
+            "google"
+          ]
+        },
+        "meta": {
+          "request_id": "01a2bf6a-3d71-77b1-8034-a1c66ec1c5f9",
+          "requested_at": "2026-12-29T01:29:00Z",
+          "took_ms": 3652,
+          "engines_failed": [],
+          "version": "2.1"
+        },
+        "results": [
+          {
+            "id": "s_92442d3527625dba",
+            "rank": 1,
+            "type": "organic",
+            "title": "Sweetwater Well Drilling & Pump Services | Ocala FL",
+            "url": "https://www.facebook.com/100089974276383/?locale=en_GB",
+            "display_url": "facebook.com \u203a 100089974276383",
+            "snippet": "Sweetwater Well Drilling & Pump Services \u2026 82 Locust Dr, Ocala, FL, United States, 34472 (352) 402-9355 info@sweetwaterwell.org",
+            "domain": "facebook.com",
+            "favicon": "https://facebook.com/favicon.ico",
+            "position": {
+              "absolute": 1
+            },
+            "engine": "google",
+            "domain_info": {
+              "tld": "com",
+              "sld": "facebook",
+              "category": "social"
+            },
+            "classification": {
+              "content_type": "webpage",
+              "source_hint": "social_media"
+            }
+          },
+          {
+            "id": "s_e551cbd088f9a5a4",
+            "rank": 2,
+            "type": "organic",
+            "title": "Water Well Service Contractors Near Ocala, FL",
+            "url": "https://www.google.com/goto?url=CAESgAEBxCJF1-OdEWoS4fCo5iQ3ueEW7VuIus3vVfiWzkJmE83XKv8t5JYKA9kRlvu8xNEVfw6AaRcnrV3rJ0ISs8fAM1jVNmtV68Q2DseOUOveXSYp2l2kP633-rRgiKWSfvHW52pz9E-ARehPzVo7SRsHrc3rDtQcGwoHyOx_o1mQBg",
+            "display_url": "wellowner.org \u203a find-a-contractor \u203a florida \u203a ocala",
+            "snippet": "Find qualified well drilling and water well service companies near Ocala, FL (229) 938-3754 (912) 772-5395 (478) 984-4470 (478) 275-0013 (912) 857-3542",
+            "domain": "wellowner.org",
+            "favicon": "https://wellowner.org/favicon.ico",
+            "position": {
+              "absolute": 2
+            },
+            "engine": "google",
+            "domain_info": {
+              "tld": "org",
+              "sld": "wellowner",
+              "category": ""
+            }
+          },
+          {
+            "id": "s_9eb611c025be961f",
+            "rank": 3,
+            "type": "organic",
+            "title": "What are good 24-hour well services near Ocala?",
+            "url": "https://www.google.com/goto?url=CAEShAEBxCJF16xssWAltwJrPTTTi9CmYkEzQ7-J_szoqo26bw8KozQEVbKtQAGPWFRYb5DJuaOTsJsNFy9BDZb_9g96DW_w86DcVnJ_mpvXqPVaoav6JBhyrpHdj8MNHHPbmswXFAQVWvfqlR3NPWtauwHuxVz2w3nJBt7Szy4Uy6l2zMdOsLg",
+            "display_url": "facebook.com",
+            "snippet": "Hey everyone. Need asap recommendation for 24 hr well service \u2026help!!!!!",
+            "domain": "facebook.com",
+            "favicon": "https://facebook.com/favicon.ico",
+            "position": {
+              "absolute": 3
+            },
+            "engine": "google",
+            "domain_info": {
+              "tld": "com",
+              "sld": "facebook",
+              "category": "social"
+            },
+            "classification": {
+              "content_type": "webpage",
+              "source_hint": "social_media"
+            }
+          },
+          {
+            "id": "s_42f5498fe2dbdd8c",
+            "rank": 4,
+            "type": "organic",
+            "title": "Sweetwater Well Drilling & Pump Service Inc. - Ocala, FL",
+            "url": "https://www.google.com/goto?url=CAESjQEBxCJF1ys90shyETD1jbgDV1_nztD62VwAHtTYp3fJcgpmGai6Vj-NOEjdno-z-KdAvusV9tMIS_MMjxmYDXFeFDJJw3mGVlgEaWuw3bwXp4Dv1hsrHvmrHwVIHDXh-KaTmx2rYQKkFnos6rJ8869FSaFhZhHMl9iBAY45XCWLQ9zhsVgAKZ9wwMK6cjs",
+            "display_url": "nextdoor.com \u203a United States \u203a Florida",
+            "snippet": "Provides residential and commercial well drilling, pump service,&nbsp;... Reasonable prices. Very knowledgeable. Compassionate too.",
+            "domain": "nextdoor.com",
+            "favicon": "https://nextdoor.com/favicon.ico",
+            "position": {
+              "absolute": 4
+            },
+            "engine": "google",
+            "domain_info": {
+              "tld": "com",
+              "sld": "nextdoor",
+              "category": ""
+            }
+          },
+          {
+            "id": "s_bd8f658b0e1ce8ac",
+            "rank": 5,
+            "type": "organic",
+            "title": "Godwin's Well Drilling & Pump Service - Florida",
+            "url": "https://www.google.com/goto?url=CAESjgEBxCJF108suImbkX2AuM_Vg0Yy46rqp35tCB-tnYbnODHpmvfiulJU0E6XTHWnBYz82LnkK7ns_HiL3D4DKTDVup2SIYUUQS2NaNgt1eChZVFq3MaZQJ_8JasMCXITR_hcsfK4yZU1h-TQCXfvQMRASmrmcwFbV5RG9hO1TzFRK0OWGm7wca8KKwU2Ydz1",
+            "display_url": "mapquest.com \u203a ... \u203a Ocala \u203a 34475",
+            "snippet": "Godwin's Well Drilling & Pump Service 2131 N Magnolia Ave Ste 103, Ocala, FL, 34475-9267",
+            "domain": "mapquest.com",
+            "favicon": "https://mapquest.com/favicon.ico",
+            "position": {
+              "absolute": 5
+            },
+            "engine": "google",
+            "domain_info": {
+              "tld": "com",
+              "sld": "mapquest",
+              "category": ""
+            }
+          },
+          {
+            "id": "s_1e1e2644d244cecb",
+            "rank": 6,
+            "type": "organic",
+            "title": "Well Drilling & Pump Service - The Ocala List",
+            "url": "https://www.google.com/goto?url=CAEShQEBxCJF18G-NrfLDptDup5Zj7HHiLt8HX2hKoCP25VO_fOcrwF_4TtIimElacMq4xbE_aI669ze_57uljIbe36Av1egZT37Mm1rlfmvro2TLTcM1gZcGnRe6erdd_YzJNYl2o3wiPcd3YZ_TeurM7vrJoH5ZzfVTlX0qyYf-gNBj8dYCQy7",
+            "display_url": "theocalalist.com \u203a Listings",
+            "snippet": "Browse well drilling &amp; pump service in Ocala (352) 758-7581 \u2026 3657 NW Gainesville Rd, Phone (352) 758-7581 Email merrell@theocalalist.\u00a0...",
+            "domain": "theocalalist.com",
+            "favicon": "https://theocalalist.com/favicon.ico",
+            "position": {
+              "absolute": 6
+            },
+            "engine": "google",
+            "domain_info": {
+              "tld": "com",
+              "sld": "theocalalist",
+              "category": ""
+            }
+          },
+          {
+            "id": "s_365e1349ea6bfa0f",
+            "rank": 7,
+            "type": "organic",
+            "title": "TOP 10 BEST Well Drilling near Horizons West / ... - Yelp",
+            "url": "https://www.google.com/goto?url=CAESrgEBxCJF1z8RDTnzu6IZjX8r-RQTm3LAMrUYt3rPZ8OfGiLOegSKkZxjQ_InltYJ6IzxLm-pZ73vh9eW2qnFHwaqD8PwMARyCGS_bVrIL5YjMfldvU3xvLcHOiYq_dVf0mpZ25HISel8EwURG3vITCrIYQ-ybEsoI2Hp4WDfeD0zdiMIfyPVMwSKrjOZz8bSD2PzmEL69OQywL4GSh555pkHxmxQanKV28YprrS3ktw",
+            "display_url": "yelp.com \u203a Local Services \u203a Well Drilling",
+            "snippet": "(407) 408-0013 Service (689) 331-8083 estimates \u2026 82 Locust Dr, Ocala, FL 34472 (352) 484-4552 hour! offers pump sales, service & installation",
+            "domain": "yelp.com",
+            "favicon": "https://yelp.com/favicon.ico",
+            "position": {
+              "absolute": 7
+            },
+            "engine": "google",
+            "domain_info": {
+              "tld": "com",
+              "sld": "yelp",
+              "category": ""
+            }
+          },
+          {
+            "id": "s_66297247c68cc71b",
+            "rank": 8,
+            "type": "organic",
+            "title": "Challenger well pressure tank installation in Ocala FL",
+            "url": "https://www.google.com/goto?url=CAES3AEBxCJF12Mmk5fbCMLONsd6RMevuWFs66rz37TwVisrkR_DicWfA7niVNmbW0HRXODkr1vlHRWUMhbS8L95EOnQFfTIUcDqFArfyfOgsIhP44_Rge2u-9mdSwPBQ3PhB-uGMCLOPHKUsGrKBVuQWAcKboHeyol1Ox1QAhU1MBJb7EIww0LWc9KW8sxliMkzQWfovjEKOdJjYexBl5A1Hy8BFH1moJeQCPpci3Npfj0jrfXbe1rh6RNj5wVflBZsjYEItMB_rpw2CWIkbLTBUOUkNrRNXVvsfpMDRyeT",
+            "display_url": "facebook.com",
+            "snippet": "Well Drilling and Pump Service 352-629-1098 New Well Construction for Residential, Irrigation, and Equestrian Arena. Licensed and Insured, us\u00a0...",
+            "domain": "facebook.com",
+            "favicon": "https://facebook.com/favicon.ico",
+            "position": {
+              "absolute": 8
+            },
+            "engine": "google",
+            "domain_info": {
+              "tld": "com",
+              "sld": "facebook",
+              "category": "social"
+            },
+            "classification": {
+              "content_type": "webpage",
+              "source_hint": "social_media"
+            }
+          }
+        ],
+        "serp_features": [
+          {
+            "id": "f_5ea3a91470683842",
+            "engine": "google",
+            "type": "ai_summary",
+            "title": "AI Overview",
+            "text": "AI Mode reply for well drilling Ocala FL\nBryant's Pump Service & Well Drilling covers municipal, agricultural, and water-treatment work with 24-hour availability, AJ's Well and Pump Service focuses on quick pump repairs and maintenance, and Advanced Well Drilling handles residential, commercial, and geothermal drilling.Do you need a new well installation, emergency pump repair, or water treatment for a residential or agricultural property?Facebook\u00b7Sweetwater Well Drilling & Pump ServicesSweetwater Well Drilling & Pump Services | Ocala FLOne of the great strengths of directional drilling is its versatility. It can be used for anything from installing basic utilities...GoogleBryant's Pump Service & Well DrillingBryant's Pump Service & Well Drilling is a state and county licensed well drilling and pump service company. We have been in busin...GoogleBryant's Pump Service & Well Drilling2131 N Magnolia Ave Ste 103, Ocala, FL 34475 \u00b7 Bryant's Pump Service & Well Drilling is a state and county licensed well drilling ...Copied to clipboardFailed to copy to clipboard. Try again later.CopiedFailed to copyCopyShareGood responseBad responseMoreAbout this responseAbout your location\nSaved timeClearHelpfulComprehensiveOtherIncorrectInappropriateNot workingUnhelpfulOtherA copy of this chat will be included.A copy of this chat and the content you shared will be included.A copy of this chat and the content you shared will be included.SubmitThanks for letting us knowGoogle may use account and system data to understand your feedback and improve our services, subject to our Privacy Policy and Terms of Service. For legal issues, make a legal removal request.\nShared\n0 files",
+            "links": [
+              {
+                "title": "Privacy Policy",
+                "url": "https://policies.google.com/privacy"
+              },
+              {
+                "title": "Terms of Service",
+                "url": "https://policies.google.com/terms"
+              },
+              {
+                "title": "make a legal removal request",
+                "url": "https://support.google.com/legal/answer/3110420"
+              }
+            ],
+            "source_result_ids": [
+              "s_92442d3527625dba"
+            ],
+            "position": {
+              "absolute": 1
+            },
+            "confidence": 0.75,
+            "extracted_at": "2026-12-29T01:29:00Z"
+          }
+        ],
+        "pagination": {
+          "page": 1,
+          "has_more": false,
+          "next_start": 10
+        }
+      }
+    },
+    {
+      "city": "Gainesville FL",
+      "service": "well drilling",
+      "phrase": "water well drilling Gainesville FL",
+      "source": "openserp:http://127.0.0.1:7000/google",
+      "observed_at": "2026-12-29T01:29:04Z",
+      "error": "",
+      "meta": {
+        "query": {
+          "text": "water well drilling Gainesville FL",
+          "engines_requested": [
+            "google"
+          ]
+        },
+        "meta": {
+          "request_id": "01a2bf6a-4bb8-7a66-82cd-7884aef3987e",
+          "requested_at": "2026-12-29T01:29:04Z",
+          "took_ms": 3521,
+          "engines_failed": [],
+          "version": "2.1"
+        }
+      },
+      "results": [
+        {
+          "position": 1,
+          "domain": "yelp.com",
+          "url": "https://www.yelp.com/biz/dampier-well-and-pump-service-gainesville-7",
+          "title": "Dampier Well and Pump Service",
+          "snippet": "DAMPIER WELL AND PUMP SERVICE, Gainesville, FL 32609, 7 Photos, (352) 275-6553, Mon - 7:00 am - 10:00 pm, (352) 275-6553 \u2026 help you with all your well drilling\u00a0...",
+          "engine": "google",
+          "kind": "directory",
+          "type": "organic",
+          "position_absolute": 1
+        },
+        {
+          "position": 2,
+          "domain": "google.com",
+          "url": "https://www.google.com/goto?url=CAESiQEBxCJF12N9ecmGt99ErmoU9zQQZuEn9ltnrSBG8s5JDvLuHYm8tk8Ktx6nmhaV10_UnVRNi-axCPqv1ns75sS-pIS-tPwtjXtLWeb_RM4smmC3LjWsiFT-wa7SF4hMbcumSbSU4xZGGLXSFb-IRq0BVcXrLLSHmhKDRp8dzTs7quZ02T92HWq0Fw",
+          "title": "Best Well Pump Repair Services in Gainesville, FL",
+          "snippet": "A & W Pump Service offers well drilling, pump repair, North Florida Water Systems provides well drilling, pump installation, and water purification solutions\u00a0...",
+          "engine": "google",
+          "kind": "unknown",
+          "type": "organic",
+          "position_absolute": 2
+        },
+        {
+          "position": 3,
+          "domain": "google.com",
+          "url": "https://www.google.com/goto?url=CAESaAHEIkXX180XGEh3aFdnt1d0XF7CCmgcyljhdOWdp55399Ik9voxGOLhfN1n50f155GshtvzFtvW9QllF7DQ_P_CSgXBS3HLUuKp_YvM2mz1Y3vhUm6auvQRITNpLKNe8hZJUBZOsFBH",
+          "title": "Advanced Well Drilling",
+          "snippet": "Advanced Well Drilling & Support Service (AWDSS) is a licensed water well contractor specializing in well drilling, pump installation, and water treatment\u00a0...",
+          "engine": "google",
+          "kind": "unknown",
+          "type": "organic",
+          "position_absolute": 3
+        },
+        {
+          "position": 4,
+          "domain": "google.com",
+          "url": "https://www.google.com/goto?url=CAESfAHEIkXXjLQIEawHZiIs9us0JeLsUH3_gIuk4MS_Zxqk5yq_qjXeE4OpcL5P-nRRy2xhdCFQznVVJjOjaV5N30VL9rTSGcxzRcWm5UfleTgrujL8FvlRtnURs8JhkV9HUcUCv6aNymNinI1HKy01tVrDEVUZV_SZgWwG4HY",
+          "title": "A & W Pump Service, Gainesville, FL 32606, US",
+          "snippet": "A & W Pump Service provides a wide variety of comprehensive residential and commercial pump services, water treatment, irrigation, water tanks, well drilling\u00a0...Read more",
+          "engine": "google",
+          "kind": "unknown",
+          "type": "organic",
+          "position_absolute": 4
+        },
+        {
+          "position": 5,
+          "domain": "google.com",
+          "url": "https://www.google.com/goto?url=CAESywEBxCJF14lZeGnfTE0ET-Jp751MKNhlYeAPwba20XiH1VmtbvnnRoMMDG43HTy0f9002ykrQNy3N0-_rcA08Q9qLizD1KchUia5hrvaehdGtR0q36aDS8EJIckdTFiOmdmKvkn0hJ_h0qqg2gI9TLfnfx1atYrjBCAunZvlxwu_8oclmpwyZkWaKNvLC0qXzEyXEbr4F7FdrqlS3j7Oen7qf6fkBiqb0tCslKQHhCCbrDVJxS3-YWvinGbIC78FosymFFnbzyUlyiJ8hg",
+          "title": "Best Well Pump Repair Services in Gainesville, FL",
+          "snippet": "May 31, 2026 \u2014 Are there well and pump companies in Gainesville, FL that can both handle drilling or pump repairs and also install water treatment systems like reverse ...",
+          "engine": "google",
+          "kind": "unknown",
+          "type": "organic",
+          "position_absolute": 5
+        },
+        {
+          "position": 6,
+          "domain": "google.com",
+          "url": "https://www.google.com/goto?url=CAESfAHEIkXXEHebZeq6A2Ss2XN6BbUyaPHFkQkWUYJegocnyD8O90IWEVCYJdzCELVe8d8-wqE2vqtB-GM-IOJtDU3Zf_m42s0IGK5B5-9vzXXDkOy-tfXXk5yL53xKQnrjQ21QFPzK8B8LCD-OgZoh26yZNKPSrQAARMEpZCE",
+          "title": "Well Inspection near Gainesville, FL",
+          "snippet": "Gainesville, FL. Water Well Drilling, Water Treatment Equipment, Water Well Pumps. FL (407) 321-0458 (850) 727-6804 (508) 246-3465",
+          "engine": "google",
+          "kind": "unknown",
+          "type": "organic",
+          "position_absolute": 6
+        },
+        {
+          "position": 7,
+          "domain": "google.com",
+          "url": "https://www.google.com/goto?url=CAESegHEIkXX_gz3rXhqdnKl7mwnaoKSz1iAYfOd3lh8WKzMiuJyVjzKUKOEzwexb-2Hfo-BoJElvbTVbyvKkI1-2RSARvXtf495hHvBOiwEc0ApFqjyHKVMW4Y4kUGkCmh25UUQT_ZKo3J02cX159BkdNHGJ65oQG68ui5U",
+          "title": "ADVANCED WELL DRILLING",
+          "snippet": "Jul 3, 2026 \u2014 Expert Well Drilling Services Advanced Well Drilling has over 25 years of Florida well drilling experience ... 9200 NW 39th Ave, Gainesville, FL\u00a0...Read more",
+          "engine": "google",
+          "kind": "unknown",
+          "type": "organic",
+          "position_absolute": 7
+        },
+        {
+          "position": 8,
+          "domain": "google.com",
+          "url": "https://www.google.com/goto?url=CAESgAEBxCJF1zZUSqTqYF85TZ71Hjbo2s-pr45-qf3pnJ4_5HXZC857VXHtVCixvYYs0fn0b00oblc33Qizi8mLzxl9TM4rRGOqF-LCH0gm6mW_d1TFGr3vA90643Fam4R80_9QGSqDbJye0zH9A9iwK8Z-6LlsWaA1qM6U73GGyWUU4A",
+          "title": "Waters Well Drilling - Gainesville, FL, 32601",
+          "snippet": "Get more information for Waters Well Drilling in Gainesville, FL. See reviews, map, get the address, and find directions.",
+          "engine": "google",
+          "kind": "unknown",
+          "type": "organic",
+          "position_absolute": 8
+        }
+      ],
+      "raw": {
+        "query": {
+          "text": "water well drilling Gainesville FL",
+          "engines_requested": [
+            "google"
+          ]
+        },
+        "meta": {
+          "request_id": "01a2bf6a-4bb8-7a66-82cd-7884aef3987e",
+          "requested_at": "2026-12-29T01:29:04Z",
+          "took_ms": 3521,
+          "engines_failed": [],
+          "version": "2.1"
+        },
+        "results": [
+          {
+            "id": "s_b41c87f3ef02c72a",
+            "rank": 1,
+            "type": "organic",
+            "title": "Dampier Well and Pump Service",
+            "url": "https://www.yelp.com/biz/dampier-well-and-pump-service-gainesville-7",
+            "display_url": "yelp.com \u203a biz \u203a dampier-well-and-pump-service-gainesvi\u2026",
+            "snippet": "DAMPIER WELL AND PUMP SERVICE, Gainesville, FL 32609, 7 Photos, (352) 275-6553, Mon - 7:00 am - 10:00 pm, (352) 275-6553 \u2026 help you with all your well drilling\u00a0...",
+            "domain": "yelp.com",
+            "favicon": "https://yelp.com/favicon.ico",
+            "position": {
+              "absolute": 1
+            },
+            "engine": "google",
+            "domain_info": {
+              "tld": "com",
+              "sld": "yelp",
+              "category": ""
+            }
+          },
+          {
+            "id": "s_2bbc846fbac05299",
+            "rank": 2,
+            "type": "organic",
+            "title": "Best Well Pump Repair Services in Gainesville, FL",
+            "url": "https://www.google.com/goto?url=CAESiQEBxCJF12N9ecmGt99ErmoU9zQQZuEn9ltnrSBG8s5JDvLuHYm8tk8Ktx6nmhaV10_UnVRNi-axCPqv1ns75sS-pIS-tPwtjXtLWeb_RM4smmC3LjWsiFT-wa7SF4hMbcumSbSU4xZGGLXSFb-IRq0BVcXrLLSHmhKDRp8dzTs7quZ02T92HWq0Fw",
+            "display_url": "yelp.com \u203a questions \u203a loc \u203a well-pump-re...",
+            "snippet": "A & W Pump Service offers well drilling, pump repair, North Florida Water Systems provides well drilling, pump installation, and water purification solutions\u00a0...",
+            "domain": "yelp.com",
+            "favicon": "https://yelp.com/favicon.ico",
+            "position": {
+              "absolute": 2
+            },
+            "engine": "google",
+            "domain_info": {
+              "tld": "com",
+              "sld": "yelp",
+              "category": ""
+            }
+          },
+          {
+            "id": "s_9695e04edafb3a64",
+            "rank": 3,
+            "type": "organic",
+            "title": "Advanced Well Drilling",
+            "url": "https://www.google.com/goto?url=CAESaAHEIkXX180XGEh3aFdnt1d0XF7CCmgcyljhdOWdp55399Ik9voxGOLhfN1n50f155GshtvzFtvW9QllF7DQ_P_CSgXBS3HLUuKp_YvM2mz1Y3vhUm6auvQRITNpLKNe8hZJUBZOsFBH",
+            "display_url": "advancedwelldrilling44.tumblr.com",
+            "snippet": "Advanced Well Drilling & Support Service (AWDSS) is a licensed water well contractor specializing in well drilling, pump installation, and water treatment\u00a0...",
+            "domain": "advancedwelldrilling44.tumblr.com",
+            "favicon": "https://advancedwelldrilling44.tumblr.com/favicon.ico",
+            "position": {
+              "absolute": 3
+            },
+            "engine": "google",
+            "domain_info": {
+              "tld": "com",
+              "sld": "tumblr",
+              "category": ""
+            }
+          },
+          {
+            "id": "s_891a0583b52e74a3",
+            "rank": 4,
+            "type": "organic",
+            "title": "A & W Pump Service, Gainesville, FL 32606, US",
+            "url": "https://www.google.com/goto?url=CAESfAHEIkXXjLQIEawHZiIs9us0JeLsUH3_gIuk4MS_Zxqk5yq_qjXeE4OpcL5P-nRRy2xhdCFQznVVJjOjaV5N30VL9rTSGcxzRcWm5UfleTgrujL8FvlRtnURs8JhkV9HUcUCv6aNymNinI1HKy01tVrDEVUZV_SZgWwG4HY",
+            "display_url": "mapquest.com \u203a ... \u203a Gainesville \u203a 32606",
+            "snippet": "A & W Pump Service provides a wide variety of comprehensive residential and commercial pump services, water treatment, irrigation, water tanks, well drilling\u00a0...Read more",
+            "domain": "mapquest.com",
+            "favicon": "https://mapquest.com/favicon.ico",
+            "position": {
+              "absolute": 4
+            },
+            "engine": "google",
+            "domain_info": {
+              "tld": "com",
+              "sld": "mapquest",
+              "category": ""
+            }
+          },
+          {
+            "id": "s_5d96ac3dbf1304a5",
+            "rank": 5,
+            "type": "organic",
+            "title": "Best Well Pump Repair Services in Gainesville, FL",
+            "url": "https://www.google.com/goto?url=CAESywEBxCJF14lZeGnfTE0ET-Jp751MKNhlYeAPwba20XiH1VmtbvnnRoMMDG43HTy0f9002ykrQNy3N0-_rcA08Q9qLizD1KchUia5hrvaehdGtR0q36aDS8EJIckdTFiOmdmKvkn0hJ_h0qqg2gI9TLfnfx1atYrjBCAunZvlxwu_8oclmpwyZkWaKNvLC0qXzEyXEbr4F7FdrqlS3j7Oen7qf6fkBiqb0tCslKQHhCCbrDVJxS3-YWvinGbIC78FosymFFnbzyUlyiJ8hg",
+            "display_url": "yelp.com \u203a questions \u203a loc \u203a gainesville-fl",
+            "snippet": "May 31, 2026 \u2014 Are there well and pump companies in Gainesville, FL that can both handle drilling or pump repairs and also install water treatment systems like reverse ...",
+            "domain": "yelp.com",
+            "favicon": "https://yelp.com/favicon.ico",
+            "position": {
+              "absolute": 5
+            },
+            "engine": "google",
+            "domain_info": {
+              "tld": "com",
+              "sld": "yelp",
+              "category": ""
+            }
+          },
+          {
+            "id": "s_1468df2d41b28709",
+            "rank": 6,
+            "type": "organic",
+            "title": "Well Inspection near Gainesville, FL",
+            "url": "https://www.google.com/goto?url=CAESfAHEIkXXEHebZeq6A2Ss2XN6BbUyaPHFkQkWUYJegocnyD8O90IWEVCYJdzCELVe8d8-wqE2vqtB-GM-IOJtDU3Zf_m42s0IGK5B5-9vzXXDkOy-tfXXk5yL53xKQnrjQ21QFPzK8B8LCD-OgZoh26yZNKPSrQAARMEpZCE",
+            "display_url": "bbb.org \u203a fl \u203a gainesville \u203a category \u203a well...",
+            "snippet": "Gainesville, FL. Water Well Drilling, Water Treatment Equipment, Water Well Pumps. FL (407) 321-0458 (850) 727-6804 (508) 246-3465",
+            "domain": "bbb.org",
+            "favicon": "https://bbb.org/favicon.ico",
+            "position": {
+              "absolute": 6
+            },
+            "engine": "google",
+            "domain_info": {
+              "tld": "org",
+              "sld": "bbb",
+              "category": ""
+            }
+          },
+          {
+            "id": "s_053a7d379f520630",
+            "rank": 7,
+            "type": "organic",
+            "title": "ADVANCED WELL DRILLING",
+            "url": "https://www.google.com/goto?url=CAESegHEIkXX_gz3rXhqdnKl7mwnaoKSz1iAYfOd3lh8WKzMiuJyVjzKUKOEzwexb-2Hfo-BoJElvbTVbyvKkI1-2RSARvXtf495hHvBOiwEc0ApFqjyHKVMW4Y4kUGkCmh25UUQT_ZKo3J02cX159BkdNHGJ65oQG68ui5U",
+            "display_url": "mcbia.org \u203a business-directory \u203a advanced-well-...",
+            "snippet": "Jul 3, 2026 \u2014 Expert Well Drilling Services Advanced Well Drilling has over 25 years of Florida well drilling experience ... 9200 NW 39th Ave, Gainesville, FL\u00a0...Read more",
+            "domain": "mcbia.org",
+            "favicon": "https://mcbia.org/favicon.ico",
+            "position": {
+              "absolute": 7
+            },
+            "engine": "google",
+            "domain_info": {
+              "tld": "org",
+              "sld": "mcbia",
+              "category": ""
+            }
+          },
+          {
+            "id": "s_8f4ca7fe84f939d2",
+            "rank": 8,
+            "type": "organic",
+            "title": "Waters Well Drilling - Gainesville, FL, 32601",
+            "url": "https://www.google.com/goto?url=CAESgAEBxCJF1zZUSqTqYF85TZ71Hjbo2s-pr45-qf3pnJ4_5HXZC857VXHtVCixvYYs0fn0b00oblc33Qizi8mLzxl9TM4rRGOqF-LCH0gm6mW_d1TFGr3vA90643Fam4R80_9QGSqDbJye0zH9A9iwK8Z-6LlsWaA1qM6U73GGyWUU4A",
+            "display_url": "mapquest.com \u203a ... \u203a Gainesville \u203a 32601",
+            "snippet": "Get more information for Waters Well Drilling in Gainesville, FL. See reviews, map, get the address, and find directions.",
+            "domain": "mapquest.com",
+            "favicon": "https://mapquest.com/favicon.ico",
+            "position": {
+              "absolute": 8
+            },
+            "engine": "google",
+            "domain_info": {
+              "tld": "com",
+              "sld": "mapquest",
+              "category": ""
+            }
+          }
+        ],
+        "serp_features": [
+          {
+            "id": "f_76c3b6298dd390a9",
+            "engine": "google",
+            "type": "ai_summary",
+            "title": "AI Overview",
+            "text": "AI Mode reply for water well drilling Gainesville FL\nDampier Well and Pump Service handles residential and commercial drilling alongside water treatment and softener installation, while A & W Pump Service covers irrigation, water tanks, and 24-hour emergency calls, and A&B Well Drilling & Pump Services serves rural and surrounding counties with 24-hour pump repair and water conditioning.Yelp+3Yelp+3Are you drilling a new well or repairing an existing system, and would you like to compare service availability, request an estimate, or check pump and water treatment options?YelpDampier Well and Pump Service - YelpDAMPIER WELL AND PUMP SERVICE - Updated December 2026 - Well Drilling - Phone Number - Yelp - Gainesville, FL Dampier Well and Pum...GoogleDampier Well and Pump ServiceReliable well drilling and pump repair contractor providing professional water treatment services.GoogleA & W Pump ServiceA & W Pump Service provides a wide variety of comprehensive residential and commercial pump services, water treatment, irrigation,GoogleA&B Well Drilling & Pump Services7075 US-27 Suite 2, Fort White, FL 32038 \u00b7 Reliable well-drilling contractor providing professional pump replacement and 24-hour r...Copied to clipboardFailed to copy to clipboard. Try again later.CopiedFailed to copyCopyShareGood responseBad responseMoreAbout this responseAbout your location\nSaved timeClearHelpfulComprehensiveOtherIncorrectInappropriateNot workingUnhelpfulOtherA copy of this chat will be included.A copy of this chat and the content you shared will be included.A copy of this chat and the content you shared will be included.SubmitThanks for letting us knowGoogle may use account and system data to understand your feedback and improve our services, subject to our Privacy Policy and Terms of Service. For legal issues, make a legal removal request.\nShared\n0 files",
+            "links": [
+              {
+                "title": "Privacy Policy",
+                "url": "https://policies.google.com/privacy"
+              },
+              {
+                "title": "Terms of Service",
+                "url": "https://policies.google.com/terms"
+              },
+              {
+                "title": "make a legal removal request",
+                "url": "https://support.google.com/legal/answer/3110420"
+              }
+            ],
+            "source_result_ids": [
+              "s_b41c87f3ef02c72a"
+            ],
+            "position": {
+              "absolute": 1
+            },
+            "confidence": 0.75,
+            "extracted_at": "2026-12-29T01:29:04Z"
+          }
+        ],
+        "pagination": {
+          "page": 1,
+          "has_more": false,
+          "next_start": 10
+        }
+      }
+    },
+    {
+      "city": "Tampa FL",
+      "service": "emergency plumber",
+      "phrase": "emergency plumber Tampa FL",
+      "source": "openserp:http://127.0.0.1:7000/google",
+      "observed_at": "2026-12-29T01:29:07Z",
+      "error": "",
+      "meta": {
+        "query": {
+          "text": "emergency plumber Tampa FL",
+          "engines_requested": [
+            "google"
+          ]
+        },
+        "meta": {
+          "request_id": "01a2bf6a-597c-78fb-9671-f23c75a2c1c9",
+          "requested_at": "2026-12-29T01:29:07Z",
+          "took_ms": 3624,
+          "engines_failed": [],
+          "version": "2.1"
+        }
+      },
+      "results": [
+        {
+          "position": 1,
+          "domain": "google.com",
+          "url": "https://www.google.com/goto?url=CAESXwHEIkXXrxIlWyB1wJoMaC9fI1ki4SQ6BldvkeYEaB_zUE5U_Ff4x6LMmPhvEHvWfLq99vE5OVmVxnlLyEgkwd830ITaAq1gvmHLS2pO01Cuy1Lpsive_0t9d1RUt6nI",
+          "title": "Top-Rated Tampa Bay Plumbers | 24/7 Emergency Plumbing",
+          "snippet": "Call ABC Plumbing! Top-rated local plumbers in Tampa. 24/7 emergency services, upfront pricing, 813-452-5952 Book Now!",
+          "engine": "google",
+          "kind": "unknown",
+          "type": "organic",
+          "position_absolute": 1
+        },
+        {
+          "position": 2,
+          "domain": "facebook.com",
+          "url": "https://www.facebook.com/fb-answers/south-tampa-emergency-plumbing",
+          "title": "South Tampa Emergency Plumbing - 24 Hour Help",
+          "snippet": "American Pro Water Damage & Restoration is on call 24/7 in Tampa, Florida and Land O' Lakes, Florida at 813-575-0530.",
+          "engine": "google",
+          "kind": "directory",
+          "type": "organic",
+          "position_absolute": 2
+        },
+        {
+          "position": 3,
+          "domain": "google.com",
+          "url": "https://www.google.com/goto?url=CAEShgEBxCJF1-l-VuWtXA_nKjbmrCbagKex6TXnDzqRtIvOxAzpA9m0wcVSY4O41s6uhu3VzqBLpO6PM97Hx2hyXV2JccagJKYWdXxRwg4gjm8heIFTbNauslc_UreWOr3pof0S4llhb-N3OtPE5Gl06t4NFs6HtbiL6Le2QHw48Z-uFBfEYZR1_g",
+          "title": "24 Hour Emergency Plumbers",
+          "snippet": "24 Hour Emergency Plumbers in Tampa, FL. 2302 W DR Martin Luther King Jr Blvd, Tampa, FL, 33607-6406 24 Hour Emergency Plumbers is a reputable plumbing service\u00a0...",
+          "engine": "google",
+          "kind": "unknown",
+          "type": "organic",
+          "position_absolute": 3
+        },
+        {
+          "position": 4,
+          "domain": "google.com",
+          "url": "https://www.google.com/goto?url=CAESmAEBxCJF1xp2mW2yqWlTnWxrcKW-ou9UniCfEk46Y1BnCrGGIIvUklHkYe_EFW_EycefuEIOEwPyK5FAqlX7HToqezYnxHuSZIOJP6j32kWRg0w_oqGLm9kS47jLrkwBnN0GQuB-Mh69fifYGeYw39h-VAYkhRLbOQ_AG9J2QLH6mzUIkq5cc9WKLzc-Z0JEGrg5JC7O8HiCiQ",
+          "title": "Best Emergency Plumbers in the Tampa Area",
+          "snippet": "For 24/7 emergency plumbing in Tampa, Pirates Plumbing and Titan Plumbing \u2026 7 days a week (813) 239-3636 for Tampa Bay.",
+          "engine": "google",
+          "kind": "unknown",
+          "type": "organic",
+          "position_absolute": 4
+        },
+        {
+          "position": 5,
+          "domain": "google.com",
+          "url": "https://www.google.com/goto?url=CAESrAEBxCJF12sME8K40cIIgtMyHxhPajnjZPvUBQlQoKhOSVMsK_Kb3m-4cTPd4k5GZv3dxplYPxUBpXdnqy4v-GpTl87BqJGO_BeIgwTQaCKpFUgKxSf9J6yxzlpbgXss2hfn_TeUvgIsFdZpbeEtumsGh9vcXH2dWgTQFuSvTrvaYtQkRbYMucoXXLVshoawzODtCVkD0kH303m6hveRmr1820v4-0V0eBfnJ2u1",
+          "title": "TOP 10 BEST 24 Hour Plumbing near South St. Petersburg",
+          "snippet": "Emergency Plumber Faucet. Tampa Bay, FL Sponsored Results Blue Bear Total Home Services - 24 Hour Plumbing \u2026 emergency plumbing Update: (727) 385-7317",
+          "engine": "google",
+          "kind": "unknown",
+          "type": "organic",
+          "position_absolute": 5
+        },
+        {
+          "position": 6,
+          "domain": "google.com",
+          "url": "https://www.google.com/goto?url=CAESewHEIkXXhg0to-B2SJ00NLIqQskcsDrvLB9ejEfayJR-0jxv9gskC8aoIgmf6Cs3_rMwR43C2Ajbin3-QHwiC2zDodkjsOz5ojV01Rd8dCKECCinbGt5V_CsKiDnX9ZpkyIfRAvwDo7ru6bLLUM3hfBjv9BEWFUrTzt9zA",
+          "title": "Emergency Plumber in Tampa, FL",
+          "snippet": "Need a plumber in Tampa open now? See current availability, book online or call +1 (415) 729-5625. Upfront pricing confirmed before work begins.",
+          "engine": "google",
+          "kind": "unknown",
+          "type": "organic",
+          "position_absolute": 6
+        },
+        {
+          "position": 7,
+          "domain": "google.com",
+          "url": "https://www.google.com/goto?url=CAESewHEIkXXKkNGN-vrcHhyUEi5hE_GJo81h6lkmmsyfohQwYt_1GOCZ6R_79DclkkTToa0EryIfh4aQuYPJ-hmYh-4rcW2p71nFxaHzr3hxAEnuM84Uh3YBUYL6cVc-jHoV6Ef8-b_oTKALQvJ2fo7Kiq99iznye5IgptgPw",
+          "title": "Emergency Tampa Plumbers: 24/7 Services, Costs, and ...",
+          "snippet": "Grable Plumbing offers 24/7 emergency service at (813) 239-3636 for burst pipes and leaks in Tampa Bay. Pro advertises a $89 service call applied toward\u00a0...",
+          "engine": "google",
+          "kind": "unknown",
+          "type": "organic",
+          "position_absolute": 7
+        },
+        {
+          "position": 8,
+          "domain": "google.com",
+          "url": "https://www.google.com/goto?url=CAESYAHEIkXXPRpWC4x8RrWdsn21KylMHNPP6iXwWYmzMdI7fqatC6MDjwWK3RTQEBAOyto8ZX2uDkRZ2WoXC8UVXs-56fKdlpY3BRDDVTM_nZovF9I8FBRVfShfspTq36a_Lw",
+          "title": "Emergency Plumber Tampa (24/7 Help) \u2013 Get Availability by ...",
+          "snippet": "Emergency Plumber Tampa24/7 Help Available. Leak, clogged toilet, burst pipe? Enter your number and get available plumbers today. Get Availability by Text.Read more",
+          "engine": "google",
+          "kind": "unknown",
+          "type": "organic",
+          "position_absolute": 8
+        }
+      ],
+      "raw": {
+        "query": {
+          "text": "emergency plumber Tampa FL",
+          "engines_requested": [
+            "google"
+          ]
+        },
+        "meta": {
+          "request_id": "01a2bf6a-597c-78fb-9671-f23c75a2c1c9",
+          "requested_at": "2026-12-29T01:29:07Z",
+          "took_ms": 3624,
+          "engines_failed": [],
+          "version": "2.1"
+        },
+        "results": [
+          {
+            "id": "s_e0a85221c60abd5e",
+            "rank": 1,
+            "type": "organic",
+            "title": "Top-Rated Tampa Bay Plumbers | 24/7 Emergency Plumbing",
+            "url": "https://www.google.com/goto?url=CAESXwHEIkXXrxIlWyB1wJoMaC9fI1ki4SQ6BldvkeYEaB_zUE5U_Ff4x6LMmPhvEHvWfLq99vE5OVmVxnlLyEgkwd830ITaAq1gvmHLS2pO01Cuy1Lpsive_0t9d1RUt6nI",
+            "display_url": "4abc.com \u203a fl \u203a plumbing",
+            "snippet": "Call ABC Plumbing! Top-rated local plumbers in Tampa. 24/7 emergency services, upfront pricing, 813-452-5952 Book Now!",
+            "domain": "4abc.com",
+            "favicon": "https://4abc.com/favicon.ico",
+            "position": {
+              "absolute": 1
+            },
+            "engine": "google",
+            "domain_info": {
+              "tld": "com",
+              "sld": "4abc",
+              "category": ""
+            }
+          },
+          {
+            "id": "s_7c4a9dfe3370bb67",
+            "rank": 2,
+            "type": "organic",
+            "title": "South Tampa Emergency Plumbing - 24 Hour Help",
+            "url": "https://www.facebook.com/fb-answers/south-tampa-emergency-plumbing",
+            "display_url": "facebook.com \u203a fb-answers \u203a south-tampa-emergency-plumb\u2026",
+            "snippet": "American Pro Water Damage & Restoration is on call 24/7 in Tampa, Florida and Land O' Lakes, Florida at 813-575-0530.",
+            "domain": "facebook.com",
+            "favicon": "https://facebook.com/favicon.ico",
+            "position": {
+              "absolute": 2
+            },
+            "engine": "google",
+            "domain_info": {
+              "tld": "com",
+              "sld": "facebook",
+              "category": "social"
+            },
+            "classification": {
+              "content_type": "webpage",
+              "source_hint": "social_media"
+            }
+          },
+          {
+            "id": "s_4597952c5ae7a2e9",
+            "rank": 3,
+            "type": "organic",
+            "title": "24 Hour Emergency Plumbers",
+            "url": "https://www.google.com/goto?url=CAEShgEBxCJF1-l-VuWtXA_nKjbmrCbagKex6TXnDzqRtIvOxAzpA9m0wcVSY4O41s6uhu3VzqBLpO6PM97Hx2hyXV2JccagJKYWdXxRwg4gjm8heIFTbNauslc_UreWOr3pof0S4llhb-N3OtPE5Gl06t4NFs6HtbiL6Le2QHw48Z-uFBfEYZR1_g",
+            "display_url": "mapquest.com \u203a ... \u203a Tampa \u203a 33607",
+            "snippet": "24 Hour Emergency Plumbers in Tampa, FL. 2302 W DR Martin Luther King Jr Blvd, Tampa, FL, 33607-6406 24 Hour Emergency Plumbers is a reputable plumbing service\u00a0...",
+            "domain": "mapquest.com",
+            "favicon": "https://mapquest.com/favicon.ico",
+            "position": {
+              "absolute": 3
+            },
+            "engine": "google",
+            "domain_info": {
+              "tld": "com",
+              "sld": "mapquest",
+              "category": ""
+            }
+          },
+          {
+            "id": "s_615a9a38856d7a2f",
+            "rank": 4,
+            "type": "organic",
+            "title": "Best Emergency Plumbers in the Tampa Area",
+            "url": "https://www.google.com/goto?url=CAESmAEBxCJF1xp2mW2yqWlTnWxrcKW-ou9UniCfEk46Y1BnCrGGIIvUklHkYe_EFW_EycefuEIOEwPyK5FAqlX7HToqezYnxHuSZIOJP6j32kWRg0w_oqGLm9kS47jLrkwBnN0GQuB-Mh69fifYGeYw39h-VAYkhRLbOQ_AG9J2QLH6mzUIkq5cc9WKLzc-Z0JEGrg5JC7O8HiCiQ",
+            "display_url": "facebook.com \u203a fb-answers \u203a who-are-the-...",
+            "snippet": "For 24/7 emergency plumbing in Tampa, Pirates Plumbing and Titan Plumbing \u2026 7 days a week (813) 239-3636 for Tampa Bay.",
+            "domain": "facebook.com",
+            "favicon": "https://facebook.com/favicon.ico",
+            "position": {
+              "absolute": 4
+            },
+            "engine": "google",
+            "domain_info": {
+              "tld": "com",
+              "sld": "facebook",
+              "category": "social"
+            },
+            "classification": {
+              "content_type": "webpage",
+              "source_hint": "social_media"
+            }
+          },
+          {
+            "id": "s_050b611fbb599376",
+            "rank": 5,
+            "type": "organic",
+            "title": "TOP 10 BEST 24 Hour Plumbing near South St. Petersburg",
+            "url": "https://www.google.com/goto?url=CAESrAEBxCJF12sME8K40cIIgtMyHxhPajnjZPvUBQlQoKhOSVMsK_Kb3m-4cTPd4k5GZv3dxplYPxUBpXdnqy4v-GpTl87BqJGO_BeIgwTQaCKpFUgKxSf9J6yxzlpbgXss2hfn_TeUvgIsFdZpbeEtumsGh9vcXH2dWgTQFuSvTrvaYtQkRbYMucoXXLVshoawzODtCVkD0kH303m6hveRmr1820v4-0V0eBfnJ2u1",
+            "display_url": "yelp.com \u203a Plumbers \u203a 24 Hour Plumbing",
+            "snippet": "Emergency Plumber Faucet. Tampa Bay, FL Sponsored Results Blue Bear Total Home Services - 24 Hour Plumbing \u2026 emergency plumbing Update: (727) 385-7317",
+            "domain": "yelp.com",
+            "favicon": "https://yelp.com/favicon.ico",
+            "position": {
+              "absolute": 5
+            },
+            "engine": "google",
+            "domain_info": {
+              "tld": "com",
+              "sld": "yelp",
+              "category": ""
+            }
+          },
+          {
+            "id": "s_58001b71e09995da",
+            "rank": 6,
+            "type": "organic",
+            "title": "Emergency Plumber in Tampa, FL",
+            "url": "https://www.google.com/goto?url=CAESewHEIkXXhg0to-B2SJ00NLIqQskcsDrvLB9ejEfayJR-0jxv9gskC8aoIgmf6Cs3_rMwR43C2Ajbin3-QHwiC2zDodkjsOz5ojV01Rd8dCKECCinbGt5V_CsKiDnX9ZpkyIfRAvwDo7ru6bLLUM3hfBjv9BEWFUrTzt9zA",
+            "display_url": "rightontimeassist.com \u203a ... \u203a Plumber \u203a Florida",
+            "snippet": "Need a plumber in Tampa open now? See current availability, book online or call +1 (415) 729-5625. Upfront pricing confirmed before work begins.",
+            "domain": "rightontimeassist.com",
+            "favicon": "https://rightontimeassist.com/favicon.ico",
+            "position": {
+              "absolute": 6
+            },
+            "engine": "google",
+            "domain_info": {
+              "tld": "com",
+              "sld": "rightontimeassist",
+              "category": ""
+            }
+          },
+          {
+            "id": "s_c5df9695d330c8ef",
+            "rank": 7,
+            "type": "organic",
+            "title": "Emergency Tampa Plumbers: 24/7 Services, Costs, and ...",
+            "url": "https://www.google.com/goto?url=CAESewHEIkXXKkNGN-vrcHhyUEi5hE_GJo81h6lkmmsyfohQwYt_1GOCZ6R_79DclkkTToa0EryIfh4aQuYPJ-hmYh-4rcW2p71nFxaHzr3hxAEnuM84Uh3YBUYL6cVc-jHoV6Ef8-b_oTKALQvJ2fo7Kiq99iznye5IgptgPw",
+            "display_url": "facebook.com \u203a fb-answers \u203a emergency-t...",
+            "snippet": "Grable Plumbing offers 24/7 emergency service at (813) 239-3636 for burst pipes and leaks in Tampa Bay. Pro advertises a $89 service call applied toward\u00a0...",
+            "domain": "facebook.com",
+            "favicon": "https://facebook.com/favicon.ico",
+            "position": {
+              "absolute": 7
+            },
+            "engine": "google",
+            "domain_info": {
+              "tld": "com",
+              "sld": "facebook",
+              "category": "social"
+            },
+            "classification": {
+              "content_type": "webpage",
+              "source_hint": "social_media"
+            }
+          },
+          {
+            "id": "s_b16ac222a9cec708",
+            "rank": 8,
+            "type": "organic",
+            "title": "Emergency Plumber Tampa (24/7 Help) \u2013 Get Availability by ...",
+            "url": "https://www.google.com/goto?url=CAESYAHEIkXXPRpWC4x8RrWdsn21KylMHNPP6iXwWYmzMdI7fqatC6MDjwWK3RTQEBAOyto8ZX2uDkRZ2WoXC8UVXs-56fKdlpY3BRDDVTM_nZovF9I8FBRVfShfspTq36a_Lw",
+            "display_url": "plumber-tampa.lovable.app",
+            "snippet": "Emergency Plumber Tampa24/7 Help Available. Leak, clogged toilet, burst pipe? Enter your number and get available plumbers today. Get Availability by Text.Read more",
+            "domain": "plumber-tampa.lovable.app",
+            "favicon": "https://plumber-tampa.lovable.app/favicon.ico",
+            "position": {
+              "absolute": 8
+            },
+            "engine": "google",
+            "domain_info": {
+              "tld": "app",
+              "sld": "lovable",
+              "category": ""
+            }
+          }
+        ],
+        "serp_features": [
+          {
+            "id": "f_9c01ca9d7da0997e",
+            "engine": "google",
+            "type": "ai_summary",
+            "title": "AI Overview",
+            "text": "AI Mode reply for emergency plumber Tampa FL\nEVERYDAYPLUMBER.com offers 365-day, 24/7 emergency dispatch for urgent issues like burst pipes and sewage backups, All Hours Plumber provides 24-hour emergency service with a 60-minute residential arrival guarantee, and Emergency Plumbing focuses on rapid leak repairs with daytime and evening hours.Would you like help narrowing down options by specific issue, arrival speed, or upfront pricing?ABC Plumbing, Sewer, Heating, Cooling & ElectricTop-Rated Tampa Bay Plumbers | 24/7 Emergency PlumbingTop-Rated Plumbers in the Tampa Bay Area. We have the equipment, expertise, and experience to get your plumbing running smoothly a...GoogleEVERYDAYPLUMBER.com3912 W South Ave, Tampa, FL 33614 \u00b7 Family-owned Tampa plumbing contractor specializing in drain cleaning, leak repair, and water ...GoogleAll Hours Plumber5401 W Kennedy Blvd Suite 100, Tampa, FL 33609 \u00b7 Professional plumbing company providing 24-hour emergency service and expert wate...Copied to clipboardFailed to copy to clipboard. Try again later.CopiedFailed to copyCopyShareGood responseBad responseMoreAbout this responseAbout your location\nSaved timeClearHelpfulComprehensiveOtherIncorrectInappropriateNot workingUnhelpfulOtherA copy of this chat will be included.A copy of this chat and the content you shared will be included.A copy of this chat and the content you shared will be included.SubmitThanks for letting us knowGoogle may use account and system data to understand your feedback and improve our services, subject to our Privacy Policy and Terms of Service. For legal issues, make a legal removal request.\nShared\n0 files",
+            "links": [
+              {
+                "title": "Privacy Policy",
+                "url": "https://policies.google.com/privacy"
+              },
+              {
+                "title": "Terms of Service",
+                "url": "https://policies.google.com/terms"
+              },
+              {
+                "title": "make a legal removal request",
+                "url": "https://support.google.com/legal/answer/3110420"
+              }
+            ],
+            "source_result_ids": [
+              "s_e0a85221c60abd5e"
+            ],
+            "position": {
+              "absolute": 1
+            },
+            "confidence": 0.75,
+            "extracted_at": "2026-12-29T01:29:07Z"
+          }
+        ],
+        "pagination": {
+          "page": 1,
+          "has_more": false,
+          "next_start": 10
+        }
+      }
+    },
+    {
+      "city": "Austin TX",
+      "service": "roof replacement",
+      "phrase": "roof replacement Austin TX",
+      "source": "openserp:http://127.0.0.1:7000/google",
+      "observed_at": "2026-12-29T01:29:11Z",
+      "error": "",
+      "meta": {
+        "query": {
+          "text": "roof replacement Austin TX",
+          "engines_requested": [
+            "google"
+          ]
+        },
+        "meta": {
+          "request_id": "01a2bf6a-67a7-7b5d-8618-7ac09b667fae",
+          "requested_at": "2026-12-29T01:29:11Z",
+          "took_ms": 3824,
+          "engines_failed": [],
+          "version": "2.1"
+        }
+      },
+      "results": [
+        {
+          "position": 1,
+          "domain": "birdcreekroofing.com",
+          "url": "https://www.birdcreekroofing.com/service-area/Austin-Texas-Roofing-Company",
+          "title": "Austin, Texas Roofing Company",
+          "snippet": "Birdcreek Roofing offers a variety of roofing services, including shingle roof installation, metal roofing, roof repairs, and commercial roofing. What areas\u00a0...Read more",
+          "engine": "google",
+          "kind": "unknown",
+          "type": "organic",
+          "position_absolute": 1
+        },
+        {
+          "position": 2,
+          "domain": "google.com",
+          "url": "https://www.google.com/goto?url=CAESlQEBxCJF17OE9FSZ1yEIH5FtIOa2nOj-L7xznQluVsq-ZWQy4e0aZ6VnTU-z35fuubTtMTnUErqRNEF4sYp4zkZnTo0eDAa0-_40tVig7hfWZj_S84rDkCdjzrkD6lv6gaK3xX1dyQh4IVZtoTsOa9eOvFQC43HqwNv3xLyM5Q0N4l9XORPIqBN23eJ8QV0xzznbsfg7XA",
+          "title": "TOP 10 BEST Roofing near Northwest Austin, Austin, TX",
+          "snippet": "Best Roofing near Northwest Austin, Austin, TX \u00b7 Battalion Roofing \u00b7 Lakeway Roofing \u00b7 Ace Roofing \u00b7 Brightline Remodeling \u00b7 Austin Roofing Company & Water Damage.Read more",
+          "engine": "google",
+          "kind": "unknown",
+          "type": "organic",
+          "position_absolute": 2
+        },
+        {
+          "position": 3,
+          "domain": "google.com",
+          "url": "https://www.google.com/goto?url=CAESaAHEIkXXTaRIMuCyplw3eH3gC8N4On0ntzSHUwYp7Wc22cZX_ICbH7fueEzaMA47aEYD1tpuoI7-Ob9weRZoPLL2x8dTvv5Yp7cimY7YcVhYOtkbvawX4SVw7MrOBvyWPahewKC7b6Kq",
+          "title": "Residential Austin Roofing | Expert Roofers in Austin, Texas",
+          "snippet": "Local Residential Austin Roofing Expertise That Counts! Our Clear Roofing Estimates, Competitive Pricing, and Punctuality Set Us Apart from Other Austin\u00a0...Read more",
+          "engine": "google",
+          "kind": "unknown",
+          "type": "organic",
+          "position_absolute": 3
+        },
+        {
+          "position": 4,
+          "domain": "google.com",
+          "url": "https://www.google.com/goto?url=CAESiwEBxCJF19BKV1h2tVA1D5ztBAP6Ahfkp0mhdaSjZF_5-Ai3f4EbtaaRSFt3gZ0pRHncO1p60qFpHa3EhH6BaFddgcCn8QEWiBB-9S2tdvJUOZ-2cdsh7SIxplJmJTXDMHQbtTFnPnkAvLR7FAZV5OnLdssIHdwTXAwq5rYviPTr7QhcK7c3Uxj2UZYk",
+          "title": "Best Roof Repair near Austin, TX 78745",
+          "snippet": "For a full tile roof replacement in Austin, TX, Acura Roofing offers a five-year labor guarantee on all roof replacements. The other top-rated companies, Austin\u00a0...Read more",
+          "engine": "google",
+          "kind": "unknown",
+          "type": "organic",
+          "position_absolute": 4
+        },
+        {
+          "position": 5,
+          "domain": "google.com",
+          "url": "https://www.google.com/goto?url=CAESdwHEIkXXGAAIcC-aIkXzTce_-Bvk7JhuLuH2-GNim3yBnhSeX4Us4JdL6DwDVKC-HHZ_q8oJ46bpgfKQuUpfTaX-k8INg8AvOJ93YMTusTTrGk0dHUg1SftlGBB_4L4tLG_mQmt1JbnZz44SuIMmTaGAZ-ZdBu-h",
+          "title": "Roofing Austin, TX (Top 100 Roofing Contractor)",
+          "snippet": "We have one of the most experienced and highest quality roofing teams in the country. Let us help with a fast, efficient repair or replacement of your roof.Read more",
+          "engine": "google",
+          "kind": "unknown",
+          "type": "organic",
+          "position_absolute": 5
+        },
+        {
+          "position": 6,
+          "domain": "google.com",
+          "url": "https://www.google.com/goto?url=CAESaAHEIkXXxSn53OVBCF-6yVb9ExkCOwNlvXPvY4cKaaq35SX2iOA7AArDzuQoXD6NinCjl7ilw2NnP_KpmZcm9w_k-1N1jsw5p2xc_YvPJLrW5Lcp_jOLbAhWaVIhFAkDbN8hsB9VCrlO",
+          "title": "Roof Replacement Services in Austin, TX",
+          "snippet": "Plan a roof replacement with A1 Roof Care in Austin and Central Texas. Compare durable roofing options, understand the process and request an assessment.",
+          "engine": "google",
+          "kind": "unknown",
+          "type": "organic",
+          "position_absolute": 6
+        },
+        {
+          "position": 7,
+          "domain": "google.com",
+          "url": "https://www.google.com/goto?url=CAESkAEBxCJF16vcu_4hnaQSHFMNrAa7EJ7U96C1x_Bickw3IgqSNtBW7nljSDFGUCfKLps64UcdBA2JwQinCKNMRr2MRS6r860CFUlGkYz3VkfpKB716Zw6FknFJhnaJa55N6mTNWKgJixJv2RjlecjWiAW42m95apVoqzmYeknHGhop8nUCejIG-CZOa1X8cwZAiw",
+          "title": "TOP 10 BEST Roof and Gutter Repair in Austin, TX",
+          "snippet": "Top 10 Best Roof and Gutter Repair Near Austin, TX: Austin Roofing Company & Water Damage (4.9 & 566 reviews), Ace Roofing (4.6 & 332 reviews), Gutter Tex\u00a0...",
+          "engine": "google",
+          "kind": "unknown",
+          "type": "organic",
+          "position_absolute": 7
+        },
+        {
+          "position": 8,
+          "domain": "google.com",
+          "url": "https://www.google.com/goto?url=CAEShgEBxCJF1-K52XoPm-776_JyO07EchYzWV8oM_fQ7JniHc5mk1uRX9KqOMRK4FFU1gSZoXtte8QAJrX8CX6dPUw5W5oFvFv6GFa2yTCHC3191M_8tGjsWdBIey4dMi5XrMEc2291FrhjWJhFcA8HVj-STBeWIzl5AotttJMbG4ZQ4rvM6oAZiQ",
+          "title": "Roof Replacement in Austin, TX | Steiner Ranch Roofing Pros",
+          "snippet": "Need roof replacement in Austin, TX? Steiner Ranch Roofing Pros offers expert installation, free estimates & insurance help. Call (512) 943-7796 today.",
+          "engine": "google",
+          "kind": "unknown",
+          "type": "organic",
+          "position_absolute": 8
+        }
+      ],
+      "raw": {
+        "query": {
+          "text": "roof replacement Austin TX",
+          "engines_requested": [
+            "google"
+          ]
+        },
+        "meta": {
+          "request_id": "01a2bf6a-67a7-7b5d-8618-7ac09b667fae",
+          "requested_at": "2026-12-29T01:29:11Z",
+          "took_ms": 3824,
+          "engines_failed": [],
+          "version": "2.1"
+        },
+        "results": [
+          {
+            "id": "s_040233b1d72c6409",
+            "rank": 1,
+            "type": "organic",
+            "title": "Austin, Texas Roofing Company",
+            "url": "https://www.birdcreekroofing.com/service-area/Austin-Texas-Roofing-Company",
+            "display_url": "birdcreekroofing.com \u203a service-area \u203a Austin-Texas-Roof\u2026",
+            "snippet": "Birdcreek Roofing offers a variety of roofing services, including shingle roof installation, metal roofing, roof repairs, and commercial roofing. What areas\u00a0...Read more",
+            "domain": "birdcreekroofing.com",
+            "favicon": "https://birdcreekroofing.com/favicon.ico",
+            "position": {
+              "absolute": 1
+            },
+            "engine": "google",
+            "domain_info": {
+              "tld": "com",
+              "sld": "birdcreekroofing",
+              "category": ""
+            }
+          },
+          {
+            "id": "s_3859af27d77fe383",
+            "rank": 2,
+            "type": "organic",
+            "title": "TOP 10 BEST Roofing near Northwest Austin, Austin, TX",
+            "url": "https://www.google.com/goto?url=CAESlQEBxCJF17OE9FSZ1yEIH5FtIOa2nOj-L7xznQluVsq-ZWQy4e0aZ6VnTU-z35fuubTtMTnUErqRNEF4sYp4zkZnTo0eDAa0-_40tVig7hfWZj_S84rDkCdjzrkD6lv6gaK3xX1dyQh4IVZtoTsOa9eOvFQC43HqwNv3xLyM5Q0N4l9XORPIqBN23eJ8QV0xzznbsfg7XA",
+            "display_url": "yelp.com \u203a Home Services \u203a Roofing",
+            "snippet": "Best Roofing near Northwest Austin, Austin, TX \u00b7 Battalion Roofing \u00b7 Lakeway Roofing \u00b7 Ace Roofing \u00b7 Brightline Remodeling \u00b7 Austin Roofing Company & Water Damage.Read more",
+            "domain": "yelp.com",
+            "favicon": "https://yelp.com/favicon.ico",
+            "position": {
+              "absolute": 2
+            },
+            "engine": "google",
+            "domain_info": {
+              "tld": "com",
+              "sld": "yelp",
+              "category": ""
+            }
+          },
+          {
+            "id": "s_e06687e0103eab59",
+            "rank": 3,
+            "type": "organic",
+            "title": "Residential Austin Roofing | Expert Roofers in Austin, Texas",
+            "url": "https://www.google.com/goto?url=CAESaAHEIkXXTaRIMuCyplw3eH3gC8N4On0ntzSHUwYp7Wc22cZX_ICbH7fueEzaMA47aEYD1tpuoI7-Ob9weRZoPLL2x8dTvv5Yp7cimY7YcVhYOtkbvawX4SVw7MrOBvyWPahewKC7b6Kq",
+            "display_url": "transitionroofing.com \u203a residential",
+            "snippet": "Local Residential Austin Roofing Expertise That Counts! Our Clear Roofing Estimates, Competitive Pricing, and Punctuality Set Us Apart from Other Austin\u00a0...Read more",
+            "domain": "transitionroofing.com",
+            "favicon": "https://transitionroofing.com/favicon.ico",
+            "position": {
+              "absolute": 3
+            },
+            "engine": "google",
+            "domain_info": {
+              "tld": "com",
+              "sld": "transitionroofing",
+              "category": ""
+            }
+          },
+          {
+            "id": "s_e1c817aa8fc56374",
+            "rank": 4,
+            "type": "organic",
+            "title": "Best Roof Repair near Austin, TX 78745",
+            "url": "https://www.google.com/goto?url=CAESiwEBxCJF19BKV1h2tVA1D5ztBAP6Ahfkp0mhdaSjZF_5-Ai3f4EbtaaRSFt3gZ0pRHncO1p60qFpHa3EhH6BaFddgcCn8QEWiBB-9S2tdvJUOZ-2cdsh7SIxplJmJTXDMHQbtTFnPnkAvLR7FAZV5OnLdssIHdwTXAwq5rYviPTr7QhcK7c3Uxj2UZYk",
+            "display_url": "yelp.com \u203a Home Services \u203a Roof Repair",
+            "snippet": "For a full tile roof replacement in Austin, TX, Acura Roofing offers a five-year labor guarantee on all roof replacements. The other top-rated companies, Austin\u00a0...Read more",
+            "domain": "yelp.com",
+            "favicon": "https://yelp.com/favicon.ico",
+            "position": {
+              "absolute": 4
+            },
+            "engine": "google",
+            "domain_info": {
+              "tld": "com",
+              "sld": "yelp",
+              "category": ""
+            }
+          },
+          {
+            "id": "s_46357a7e8f7654be",
+            "rank": 5,
+            "type": "organic",
+            "title": "Roofing Austin, TX (Top 100 Roofing Contractor)",
+            "url": "https://www.google.com/goto?url=CAESdwHEIkXXGAAIcC-aIkXzTce_-Bvk7JhuLuH2-GNim3yBnhSeX4Us4JdL6DwDVKC-HHZ_q8oJ46bpgfKQuUpfTaX-k8INg8AvOJ93YMTusTTrGk0dHUg1SftlGBB_4L4tLG_mQmt1JbnZz44SuIMmTaGAZ-ZdBu-h",
+            "display_url": "restoremastersllc.com \u203a Locations",
+            "snippet": "We have one of the most experienced and highest quality roofing teams in the country. Let us help with a fast, efficient repair or replacement of your roof.Read more",
+            "domain": "restoremastersllc.com",
+            "favicon": "https://restoremastersllc.com/favicon.ico",
+            "position": {
+              "absolute": 5
+            },
+            "engine": "google",
+            "domain_info": {
+              "tld": "com",
+              "sld": "restoremastersllc",
+              "category": ""
+            }
+          },
+          {
+            "id": "s_6fb5ee8795cb2b47",
+            "rank": 6,
+            "type": "organic",
+            "title": "Roof Replacement Services in Austin, TX",
+            "url": "https://www.google.com/goto?url=CAESaAHEIkXXxSn53OVBCF-6yVb9ExkCOwNlvXPvY4cKaaq35SX2iOA7AArDzuQoXD6NinCjl7ilw2NnP_KpmZcm9w_k-1N1jsw5p2xc_YvPJLrW5Lcp_jOLbAhWaVIhFAkDbN8hsB9VCrlO",
+            "display_url": "a1roofcare.com \u203a roofing-replacement",
+            "snippet": "Plan a roof replacement with A1 Roof Care in Austin and Central Texas. Compare durable roofing options, understand the process and request an assessment.",
+            "domain": "a1roofcare.com",
+            "favicon": "https://a1roofcare.com/favicon.ico",
+            "position": {
+              "absolute": 6
+            },
+            "engine": "google",
+            "domain_info": {
+              "tld": "com",
+              "sld": "a1roofcare",
+              "category": ""
+            }
+          },
+          {
+            "id": "s_d7c6a04690df1eec",
+            "rank": 7,
+            "type": "organic",
+            "title": "TOP 10 BEST Roof and Gutter Repair in Austin, TX",
+            "url": "https://www.google.com/goto?url=CAESkAEBxCJF16vcu_4hnaQSHFMNrAa7EJ7U96C1x_Bickw3IgqSNtBW7nljSDFGUCfKLps64UcdBA2JwQinCKNMRr2MRS6r860CFUlGkYz3VkfpKB716Zw6FknFJhnaJa55N6mTNWKgJixJv2RjlecjWiAW42m95apVoqzmYeknHGhop8nUCejIG-CZOa1X8cwZAiw",
+            "display_url": "yelp.com \u203a Home Services",
+            "snippet": "Top 10 Best Roof and Gutter Repair Near Austin, TX: Austin Roofing Company & Water Damage (4.9 & 566 reviews), Ace Roofing (4.6 & 332 reviews), Gutter Tex\u00a0...",
+            "domain": "yelp.com",
+            "favicon": "https://yelp.com/favicon.ico",
+            "position": {
+              "absolute": 7
+            },
+            "engine": "google",
+            "domain_info": {
+              "tld": "com",
+              "sld": "yelp",
+              "category": ""
+            }
+          },
+          {
+            "id": "s_820010855fc94086",
+            "rank": 8,
+            "type": "organic",
+            "title": "Roof Replacement in Austin, TX | Steiner Ranch Roofing Pros",
+            "url": "https://www.google.com/goto?url=CAEShgEBxCJF1-K52XoPm-776_JyO07EchYzWV8oM_fQ7JniHc5mk1uRX9KqOMRK4FFU1gSZoXtte8QAJrX8CX6dPUw5W5oFvFv6GFa2yTCHC3191M_8tGjsWdBIey4dMi5XrMEc2291FrhjWJhFcA8HVj-STBeWIzl5AotttJMbG4ZQ4rvM6oAZiQ",
+            "display_url": "steinerranchroofingpros.com \u203a services \u203a roof-re...",
+            "snippet": "Need roof replacement in Austin, TX? Steiner Ranch Roofing Pros offers expert installation, free estimates & insurance help. Call (512) 943-7796 today.",
+            "domain": "steinerranchroofingpros.com",
+            "favicon": "https://steinerranchroofingpros.com/favicon.ico",
+            "position": {
+              "absolute": 8
+            },
+            "engine": "google",
+            "domain_info": {
+              "tld": "com",
+              "sld": "steinerranchroofingpros",
+              "category": ""
+            }
+          }
+        ],
+        "serp_features": [
+          {
+            "id": "f_46fc7472f398f190",
+            "engine": "google",
+            "type": "ai_summary",
+            "title": "AI Overview",
+            "text": "AI Mode reply for roof replacement Austin TX\nAustin Roofing Company & Water Damage | WDR focuses on water damage restoration and storm-hail replacements with W-2 crews, LOA Construction and Austin Roofing handles commercial roofing and same-day replacements with insurance claim assistance, and Matthew Lorand Roofing offers family-owned service since 1998 across shingle, metal, tile, slate, and wood roofs.Would you like to narrow options by roof material, schedule a free inspection, or review insurance claim coverage?Birdcreek RoofingAustin, Texas Roofing Company | Birdcreek RoofingWhat types of roofing services does Birdcreek Roofing offer? Birdcreek Roofing offers a variety of roofing services, including shi...transitionroofing.comResidential Austin Roofing | Expert Roofers in Austin, TexasLocal Residential Austin Roofing Expertise That Counts! Our Clear Roofing Estimates, Competitive Pricing, and Punctuality Set Us A...YelpTOP 10 BEST Roofing near Northwest Austin, Austin, TX - YelpBest Roofing near Northwest Austin, Austin, TX. Sponsored Results. Battalion Roofing - Roofing near me - Austin, Texas \u00b7 Battalion...GoogleAustin Roofing Company & Water Damage | WDRResponsive roofing contractor specializing in roof repairs, replacements, and water damage restoration.GoogleAustin Roofing Company & Water Damage | WDR9711 Beck Cir, Austin, TX 78758 \u00b7 Responsive roofing contractor specializing in roof repairs, replacements, and water damage resto...GoogleLOA Construction and Austin Roofing706 W Ben White Blvd Ste 200B, Austin, TX 78704 \u00b7 Professional roofing contractor providing efficient roof replacement and insuran...GoogleMatthew Lorand Roofing7215 Chimney Corners, Austin, TX 78731 \u00b7 Matthew Lorand Roofing is a family-owned, Better Business Bureau (BBB) Accredited roofing...Copied to clipboardFailed to copy to clipboard. Try again later.CopiedFailed to copyCopyShareGood responseBad responseMoreAbout this responseAbout your location\nSaved timeClearHelpfulComprehensiveOtherIncorrectInappropriateNot workingUnhelpfulOtherA copy of this chat will be included.A copy of this chat and the content you shared will be included.A copy of this chat and the content you shared will be included.SubmitThanks for letting us knowGoogle may use account and system data to understand your feedback and improve our services, subject to our Privacy Policy and Terms of Service. For legal issues, make a legal removal request.\nShared\n0 files",
+            "links": [
+              {
+                "title": "Privacy Policy",
+                "url": "https://policies.google.com/privacy"
+              },
+              {
+                "title": "Terms of Service",
+                "url": "https://policies.google.com/terms"
+              },
+              {
+                "title": "make a legal removal request",
+                "url": "https://support.google.com/legal/answer/3110420"
+              }
+            ],
+            "source_result_ids": [
+              "s_040233b1d72c6409"
+            ],
+            "position": {
+              "absolute": 1
+            },
+            "confidence": 0.75,
+            "extracted_at": "2026-12-29T01:29:11Z"
+          }
+        ],
+        "pagination": {
+          "page": 1,
+          "has_more": false,
+          "next_start": 10
+        }
+      }
+    },
+    {
+      "city": "Denver CO",
+      "service": "teeth whitening",
+      "phrase": "teeth whitening Denver CO",
+      "source": "openserp:http://127.0.0.1:7000/google",
+      "observed_at": "2026-12-29T01:29:15Z",
+      "error": "",
+      "meta": {
+        "query": {
+          "text": "teeth whitening Denver CO",
+          "engines_requested": [
+            "google"
+          ]
+        },
+        "meta": {
+          "request_id": "01a2bf6a-769b-7b87-98ec-fc98fc088b85",
+          "requested_at": "2026-12-29T01:29:15Z",
+          "took_ms": 3570,
+          "engines_failed": [],
+          "version": "2.1"
+        }
+      },
+      "results": [
+        {
+          "position": 1,
+          "domain": "google.com",
+          "url": "https://www.google.com/goto?url=CAESfQHEIkXXatDO7eWXonFOE5z1E3q18hfV1bSb45GcF41UZfCFMPG_Dqw4Y8wsmnB3TAeodc63-8hXZild6deg1zJbzOYlo4tD-2JIZ8u3eq0J2QC_awlQfKA0zCksQ6hbjpE-bBM70d7xlOyB-rVujZILR0SLkWtIsXT5v_Tc",
+          "title": "Teeth Whitening",
+          "snippet": "Teeth Whitening in Denver, CO. Contact Paloma Dental today at 720-440-7743, email us at hello@palomadental.org, or book online to schedule an appointment. 1225\u00a0...",
+          "engine": "google",
+          "kind": "unknown",
+          "type": "organic",
+          "position_absolute": 1
+        },
+        {
+          "position": 2,
+          "domain": "google.com",
+          "url": "https://www.google.com/goto?url=CAEScQHEIkXX6McInVsFvb82sPeRaY6b2jYJKNc4nnqO7AmIoypAOh5qxcLpVvLTER1SqhP5kw3E-pc4t5T1h77w7U7SKRldU_l8qqsf14JNzU9wb1cDU0kF57-FxXVCZQ5yoiKqumLHQR9Gu5kPtSn6KOpT",
+          "title": "Teeth Whitening - Dentist Denver, CO",
+          "snippet": "5800 E. Evans Ave, Suite 100 Denver, CO 80222 (303) 377-4445 \u2026 5800 E. Evans Ave, Suite 100, Denver, CO, 80222, Hours Monday: 10:00 am-7:00 pm Tuesday: 9:00 am\u00a0...",
+          "engine": "google",
+          "kind": "unknown",
+          "type": "organic",
+          "position_absolute": 2
+        },
+        {
+          "position": 3,
+          "domain": "greenwooddental.com",
+          "url": "https://www.greenwooddental.com/services/whitening",
+          "title": "Teeth Whitening Near Me in Greenwood Village, CO",
+          "snippet": "Teeth Whitening near me offered by Greenwood Dental Associates located in Greenwood Village, CO 80111 for all your family and cosmetic dentistry needs.",
+          "engine": "google",
+          "kind": "unknown",
+          "type": "organic",
+          "position_absolute": 3
+        },
+        {
+          "position": 4,
+          "domain": "margiewilliamsdds.com",
+          "url": "https://margiewilliamsdds.com/denver-dentist-shares-expert-teeth-whitening-secrets-for-a-brighter-smile",
+          "title": "How a Denver Dentist Can Help You Get a Brighter, Whiter ...",
+          "snippet": "Aug 21, 2025 \u2014 Want a brighter smile? Our Denver dentist shares safe teeth whitening tips and treatments to restore your confidence. Book your visit today!",
+          "engine": "google",
+          "kind": "unknown",
+          "type": "organic",
+          "position_absolute": 4
+        },
+        {
+          "position": 5,
+          "domain": "google.com",
+          "url": "https://www.google.com/goto?url=CAESegHEIkXXqblph-Xn_msnT2YHj3_hqNhuVW-or57iaphCJOksNzWzTs4ORJCpu0ratNIX_xt52xmlee5-mNxUl6Ab9-terEXnMIbyMFeFzVpTkYrSdZ-adrspKQq_dUsR8cQhAsC1Eh0jSamvfGJ99tXIwEqpLvzcbVaS",
+          "title": "Find Teeth Whitening Treatment Near Denver, CO",
+          "snippet": "University Dental Arts provides a relaxed, judgment-free space with advanced dental treatments tailored to your needs. Whether restoring your smile or\u00a0...Read more",
+          "engine": "google",
+          "kind": "unknown",
+          "type": "organic",
+          "position_absolute": 5
+        },
+        {
+          "position": 6,
+          "domain": "google.com",
+          "url": "https://www.google.com/goto?url=CAESqwEBxCJF1zWHxGFruz2GqqCx6aURbq1yjAJtKzNS-KxOjHhQiNNuZ5RHKKm0Olt4zslygPPJjkwh66dbZtTp4LJS8SZICKBCbWrrVj3QdNfBLWrzmuviL6CdMbuElYspa-_ovhlbxeSca1vnZtGrvN3eoQpfDfydBM_YiRPvIvpzcqvtyvV4V3d4GH7pg8-b3jm5mWaTUMpAOlsN6DuGQqeCwcgpjkMqeImy_Fg",
+          "title": "Teeth Whitening in Denver: Achieve Your Brightest Smile",
+          "snippet": "Dec 13, 2026 \u2014 Denver, CO 80222 New patients (303) 214-6419 info@bisselldentalgroup.com. Office hours. Monday8:00 am \u2013 4:00 pm. Tuesday9:00 am \u2013 5:00 pm.Read more",
+          "engine": "google",
+          "kind": "unknown",
+          "type": "organic",
+          "position_absolute": 6
+        },
+        {
+          "position": 7,
+          "domain": "google.com",
+          "url": "https://www.google.com/goto?url=CAESgAEBxCJF10yyr4Q3insG1lXrrYVTOvQg9tTADbz-Qxa78Vm7RZ_-1gu5lF3S-CXaQTq5g6a4b1b_SLvNwYgfzKnoqQMFcE0daibetpLwvSMJi207_h2eYP3i9qNYIPyO3LSxdT6I4YQNNqDelhtMIy0MwW1xiI-HT9XsVlIR4J6Msg",
+          "title": "Professional Teeth Whitening Guide in Denver",
+          "snippet": "Learn how professional teeth whitening works, from a dental evaluation to in-office or take-home trays, at Macri Dental in Greenwood Village. Book a visit.",
+          "engine": "google",
+          "kind": "unknown",
+          "type": "organic",
+          "position_absolute": 7
+        },
+        {
+          "position": 8,
+          "domain": "google.com",
+          "url": "https://www.google.com/goto?url=CAESjwEBxCJF14imOICtqxFUUOP477y546tew6bQawmVmDS9VPmxZoWc-6GALxsUjcEPex6M3KeoTDW-ixyjqSqP9xLnO0b-iycrtPOvMqLPJ1DIdhlz_s1Rk64KswI828tVEwhKB23nHdyasC930TPAnnFXaEqWjxSeh_PLBYG1RT1xZsEIu7fTIFXslDf-nxEc2Q",
+          "title": "Best Teeth Whitening near Lodo, Denver, CO - Yelp",
+          "snippet": "4402 Umatilla St, Denver, CO 80211. Denver's best choice for all natural teeth whitening! Instant results and little to no sensitivity! In office and mobile\u00a0...",
+          "engine": "google",
+          "kind": "unknown",
+          "type": "organic",
+          "position_absolute": 8
+        }
+      ],
+      "raw": {
+        "query": {
+          "text": "teeth whitening Denver CO",
+          "engines_requested": [
+            "google"
+          ]
+        },
+        "meta": {
+          "request_id": "01a2bf6a-769b-7b87-98ec-fc98fc088b85",
+          "requested_at": "2026-12-29T01:29:15Z",
+          "took_ms": 3570,
+          "engines_failed": [],
+          "version": "2.1"
+        },
+        "results": [
+          {
+            "id": "s_5adb5e2cf8f3f4e2",
+            "rank": 1,
+            "type": "organic",
+            "title": "Teeth Whitening",
+            "url": "https://www.google.com/goto?url=CAESfQHEIkXXatDO7eWXonFOE5z1E3q18hfV1bSb45GcF41UZfCFMPG_Dqw4Y8wsmnB3TAeodc63-8hXZild6deg1zJbzOYlo4tD-2JIZ8u3eq0J2QC_awlQfKA0zCksQ6hbjpE-bBM70d7xlOyB-rVujZILR0SLkWtIsXT5v_Tc",
+            "display_url": "palomadental.org \u203a cosmetic-dentistry \u203a tee...",
+            "snippet": "Teeth Whitening in Denver, CO. Contact Paloma Dental today at 720-440-7743, email us at hello@palomadental.org, or book online to schedule an appointment. 1225\u00a0...",
+            "domain": "palomadental.org",
+            "favicon": "https://palomadental.org/favicon.ico",
+            "position": {
+              "absolute": 1
+            },
+            "engine": "google",
+            "domain_info": {
+              "tld": "org",
+              "sld": "palomadental",
+              "category": ""
+            }
+          },
+          {
+            "id": "s_5951ea3f3d481e78",
+            "rank": 2,
+            "type": "organic",
+            "title": "Teeth Whitening - Dentist Denver, CO",
+            "url": "https://www.google.com/goto?url=CAEScQHEIkXX6McInVsFvb82sPeRaY6b2jYJKNc4nnqO7AmIoypAOh5qxcLpVvLTER1SqhP5kw3E-pc4t5T1h77w7U7SKRldU_l8qqsf14JNzU9wb1cDU0kF57-FxXVCZQ5yoiKqumLHQR9Gu5kPtSn6KOpT",
+            "display_url": "fainbergdentalcenter.com \u203a zoom-whitening",
+            "snippet": "5800 E. Evans Ave, Suite 100 Denver, CO 80222 (303) 377-4445 \u2026 5800 E. Evans Ave, Suite 100, Denver, CO, 80222, Hours Monday: 10:00 am-7:00 pm Tuesday: 9:00 am\u00a0...",
+            "domain": "fainbergdentalcenter.com",
+            "favicon": "https://fainbergdentalcenter.com/favicon.ico",
+            "position": {
+              "absolute": 2
+            },
+            "engine": "google",
+            "domain_info": {
+              "tld": "com",
+              "sld": "fainbergdentalcenter",
+              "category": ""
+            }
+          },
+          {
+            "id": "s_6d94f1aa75ceee44",
+            "rank": 3,
+            "type": "organic",
+            "title": "Teeth Whitening Near Me in Greenwood Village, CO",
+            "url": "https://www.greenwooddental.com/services/whitening",
+            "display_url": "greenwooddental.com \u203a services \u203a whitening",
+            "snippet": "Teeth Whitening near me offered by Greenwood Dental Associates located in Greenwood Village, CO 80111 for all your family and cosmetic dentistry needs.",
+            "domain": "greenwooddental.com",
+            "favicon": "https://greenwooddental.com/favicon.ico",
+            "position": {
+              "absolute": 3
+            },
+            "engine": "google",
+            "domain_info": {
+              "tld": "com",
+              "sld": "greenwooddental",
+              "category": ""
+            }
+          },
+          {
+            "id": "s_165702e39ef474c5",
+            "rank": 4,
+            "type": "organic",
+            "title": "How a Denver Dentist Can Help You Get a Brighter, Whiter ...",
+            "url": "https://margiewilliamsdds.com/denver-dentist-shares-expert-teeth-whitening-secrets-for-a-brighter-smile",
+            "display_url": "margiewilliamsdds.com \u203a denver-dentist-shares-expert-teet\u2026",
+            "snippet": "Aug 21, 2025 \u2014 Want a brighter smile? Our Denver dentist shares safe teeth whitening tips and treatments to restore your confidence. Book your visit today!",
+            "domain": "margiewilliamsdds.com",
+            "favicon": "https://margiewilliamsdds.com/favicon.ico",
+            "position": {
+              "absolute": 4
+            },
+            "engine": "google",
+            "domain_info": {
+              "tld": "com",
+              "sld": "margiewilliamsdds",
+              "category": ""
+            }
+          },
+          {
+            "id": "s_a0a12d03af23ab3d",
+            "rank": 5,
+            "type": "organic",
+            "title": "Find Teeth Whitening Treatment Near Denver, CO",
+            "url": "https://www.google.com/goto?url=CAESegHEIkXXqblph-Xn_msnT2YHj3_hqNhuVW-or57iaphCJOksNzWzTs4ORJCpu0ratNIX_xt52xmlee5-mNxUl6Ab9-terEXnMIbyMFeFzVpTkYrSdZ-adrspKQq_dUsR8cQhAsC1Eh0jSamvfGJ99tXIwEqpLvzcbVaS",
+            "display_url": "opencare.com \u203a Denver Dentists",
+            "snippet": "University Dental Arts provides a relaxed, judgment-free space with advanced dental treatments tailored to your needs. Whether restoring your smile or\u00a0...Read more",
+            "domain": "opencare.com",
+            "favicon": "https://opencare.com/favicon.ico",
+            "position": {
+              "absolute": 5
+            },
+            "engine": "google",
+            "domain_info": {
+              "tld": "com",
+              "sld": "opencare",
+              "category": ""
+            }
+          },
+          {
+            "id": "s_17a9227f5ac59beb",
+            "rank": 6,
+            "type": "organic",
+            "title": "Teeth Whitening in Denver: Achieve Your Brightest Smile",
+            "url": "https://www.google.com/goto?url=CAESqwEBxCJF1zWHxGFruz2GqqCx6aURbq1yjAJtKzNS-KxOjHhQiNNuZ5RHKKm0Olt4zslygPPJjkwh66dbZtTp4LJS8SZICKBCbWrrVj3QdNfBLWrzmuviL6CdMbuElYspa-_ovhlbxeSca1vnZtGrvN3eoQpfDfydBM_YiRPvIvpzcqvtyvV4V3d4GH7pg8-b3jm5mWaTUMpAOlsN6DuGQqeCwcgpjkMqeImy_Fg",
+            "display_url": "bisselldentalgroup.com \u203a patient-info \u203a articles",
+            "snippet": "Dec 13, 2026 \u2014 Denver, CO 80222 New patients (303) 214-6419 info@bisselldentalgroup.com. Office hours. Monday8:00 am \u2013 4:00 pm. Tuesday9:00 am \u2013 5:00 pm.Read more",
+            "domain": "bisselldentalgroup.com",
+            "favicon": "https://bisselldentalgroup.com/favicon.ico",
+            "position": {
+              "absolute": 6
+            },
+            "engine": "google",
+            "domain_info": {
+              "tld": "com",
+              "sld": "bisselldentalgroup",
+              "category": ""
+            }
+          },
+          {
+            "id": "s_418bfb2b9b62100b",
+            "rank": 7,
+            "type": "organic",
+            "title": "Professional Teeth Whitening Guide in Denver",
+            "url": "https://www.google.com/goto?url=CAESgAEBxCJF10yyr4Q3insG1lXrrYVTOvQg9tTADbz-Qxa78Vm7RZ_-1gu5lF3S-CXaQTq5g6a4b1b_SLvNwYgfzKnoqQMFcE0daibetpLwvSMJi207_h2eYP3i9qNYIPyO3LSxdT6I4YQNNqDelhtMIy0MwW1xiI-HT9XsVlIR4J6Msg",
+            "display_url": "macridental.com \u203a professional-teeth-whitening-...",
+            "snippet": "Learn how professional teeth whitening works, from a dental evaluation to in-office or take-home trays, at Macri Dental in Greenwood Village. Book a visit.",
+            "domain": "macridental.com",
+            "favicon": "https://macridental.com/favicon.ico",
+            "position": {
+              "absolute": 7
+            },
+            "engine": "google",
+            "domain_info": {
+              "tld": "com",
+              "sld": "macridental",
+              "category": ""
+            }
+          },
+          {
+            "id": "s_f5485384758c8217",
+            "rank": 8,
+            "type": "organic",
+            "title": "Best Teeth Whitening near Lodo, Denver, CO - Yelp",
+            "url": "https://www.google.com/goto?url=CAESjwEBxCJF14imOICtqxFUUOP477y546tew6bQawmVmDS9VPmxZoWc-6GALxsUjcEPex6M3KeoTDW-ixyjqSqP9xLnO0b-iycrtPOvMqLPJ1DIdhlz_s1Rk64KswI828tVEwhKB23nHdyasC930TPAnnFXaEqWjxSeh_PLBYG1RT1xZsEIu7fTIFXslDf-nxEc2Q",
+            "display_url": "m.yelp.com \u203a ... \u203a Teeth Whitening",
+            "snippet": "4402 Umatilla St, Denver, CO 80211. Denver's best choice for all natural teeth whitening! Instant results and little to no sensitivity! In office and mobile\u00a0...",
+            "domain": "m.yelp.com",
+            "favicon": "https://m.yelp.com/favicon.ico",
+            "position": {
+              "absolute": 8
+            },
+            "engine": "google",
+            "domain_info": {
+              "tld": "com",
+              "sld": "yelp",
+              "category": ""
+            }
+          }
+        ],
+        "serp_features": [
+          {
+            "id": "f_70ce40996d6ff86d",
+            "engine": "google",
+            "type": "ai_summary",
+            "title": "AI Overview",
+            "text": "AI Mode reply for teeth whitening Denver CO\n5280 Teeth Whitening specializes exclusively in enamel-sealing LED treatments, We Whiten Teeth Whitening pairs cosmetic whitening with massage chairs and evening hours, and Yevonne\u2019s Elite Teeth Whitening LLC (DaVinci) offers laser treatments with desensitizing options across extended daily hours.Would you like to compare treatment pricing, check appointment availability, or look into dental office options in Denver?Paloma DentalTeeth Whitening - Paloma DentalIn-office teeth whitening is the fastest way to whiten teeth. During treatment, a whitening product is applied to the teeth while ...Google5280 Teeth Whitening90 Madison St Ste 202, Denver, CO 80206 \u00b7 5280 Teeth Whitening is Denver\u2019s highest-rated in-office whitening studio, recognized as...GoogleWe Whiten Teeth Whitening3000 E 3rd Ave #31, Denver, CO 80206 \u00b7 Cosmetic teeth whitening studio featuring massage chairs and professional whitening session...GoogleYevonne\u2019s Elite Teeth Whitening LLC (DaVinci)3090 S Jamaica Ct Ste 110, Aurora, CO 80014 \u00b7 \u201c5-star teeth whitening \u2014 fast, affordable, and beautiful results.\u201dThis is for informational purposes only. For medical advice or diagnosis, consult a professional. AI responses may include mistakes. Learn moreCopied to clipboardFailed to copy to clipboard. Try again later.CopiedFailed to copyCopyShareGood responseBad responseMoreAbout this responseAbout your location\nSaved timeClearHelpfulComprehensiveOtherIncorrectInappropriateNot workingUnhelpfulOtherA copy of this chat will be included.A copy of this chat and the content you shared will be included.A copy of this chat and the content you shared will be included.SubmitThanks for letting us knowGoogle may use account and system data to understand your feedback and improve our services, subject to our Privacy Policy and Terms of Service. For legal issues, make a legal removal request.\nShared\n0 files",
+            "links": [
+              {
+                "title": "Learn more about AI Mode",
+                "url": "https://support.google.com/websearch?p=ai_overviews"
+              },
+              {
+                "title": "Privacy Policy",
+                "url": "https://policies.google.com/privacy"
+              },
+              {
+                "title": "Terms of Service",
+                "url": "https://policies.google.com/terms"
+              },
+              {
+                "title": "make a legal removal request",
+                "url": "https://support.google.com/legal/answer/3110420"
+              }
+            ],
+            "source_result_ids": [
+              "s_5adb5e2cf8f3f4e2"
+            ],
+            "position": {
+              "absolute": 1
+            },
+            "confidence": 0.75,
+            "extracted_at": "2026-12-29T01:29:15Z"
+          }
+        ],
+        "pagination": {
+          "page": 1,
+          "has_more": false,
+          "next_start": 10
+        }
+      }
+    }
+  ]
+}
